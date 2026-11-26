@@ -1,0 +1,184 @@
+﻿email_id,category,sender,subject,body,label
+N001,Work,Morgan Lee <morgan.lee@astertech.example.com>,Wednesday Sprint Check-in,"Hi team,
+
+Our sprint check-in is moving to Wednesday, December 2, at 10:30 a.m. in Conference Room Birch. Please be ready to show the current checkout API flow and mention any issues still open in the exception log. Interns can pair with their mentors if they would rather share one screen.
+
+Add your updates to the sprint board by 5 p.m. Tuesday so I can organize the agenda.
+
+Thanks,
+Morgan",0
+N002,Work,Jordan Patel <jordan.patel@astertech.example.com>,Follow-up on Pull Request #184,"Hey,
+
+I reviewed your fix for the cache timeout in pull request #184. The approach looks good, but the new helper needs a unit test for a missing user ID. Could you add that and update the PR by noon on Friday, December 4?
+
+If the test passes in CI, we can include the fix in Monday's staging deployment. You don't need to change the API documentation because the response format is staying the same.
+
+—Jordan",0
+N003,Work,People Operations <peopleops@astertech.example.com>,Intern Badge Pickup and Safety Orientation,"Hello,
+
+Your updated building badge is ready. Please stop by the reception desk in Building C on Thursday, December 3, between 9 and 11 a.m. and bring a photo ID. The ten-minute safety orientation will be held on the second floor immediately after pickup.
+
+Before arriving, complete the visitor and emergency-contact forms on the employee portal by Tuesday, December 1, at 6 p.m. Contact People Operations if that window conflicts with class.
+
+Best,
+People Operations",0
+N004,Work,Elena Ruiz <elena.ruiz@astertech.example.com>,Dashboard Demo Preparation,"Hi everyone,
+
+The product team will demonstrate the new analytics dashboard to our internal stakeholders on Wednesday, December 9, at 2 p.m. over video call. Please verify that the date filters and CSV export feature work in the staging environment.
+
+Send me two screenshots and any known issues by noon on Tuesday, December 8. Use only sample data in the demo; no customer records should appear on screen.
+
+Thanks,
+Elena",0
+N005,Work,IT Operations <operations@astertech.example.com>,Staging Maintenance on Sunday,"Hello developers,
+
+The staging environment will be unavailable for deployments on Sunday, December 6, from 1 to 3 a.m. Eastern while we update the database cluster. Existing staging dashboards may load slowly during this window.
+
+Production services are not affected, and no action is required unless you scheduled a weekend test. If a staging login problem continues after 3 a.m., open an IT ticket with a screenshot and the approximate time.
+
+IT Operations",0
+N006,Professor,Professor Alvarez <alvarez@campus.example.com>,CS 301 Final Review Session,"Dear class,
+
+Our CS 301 final review session will take place on Tuesday, December 8, from 4:30 to 5:30 p.m. in Room 214 of the Science Building. We will work through examples of evaluation metrics, train/test splitting, and error analysis.
+
+I will post the practice questions to Canvas by Saturday, December 5. Please bring a laptop if possible; the session will include a short notebook exercise. Attendance is optional.
+
+Professor Alvarez",0
+N007,Professor,Professor Kim <kim@campus.example.com>,Research Reflection Due December 3,"Hello everyone,
+
+The research reflection is due Thursday, December 3, at 11:59 p.m. Submit one PDF through Canvas. Your paper should be 750–1,000 words and cite at least two readings from our course.
+
+You may use the rubric posted in the Week 14 module to check your draft. Late submissions lose 10% per calendar day unless you have an approved extension. Please do not email attachments; Canvas will be the official submission record.
+
+Professor Kim",0
+N008,Professor,Dr. Nwosu <nwosu@campus.example.com>,Friday Lab Moved to Monday,"Students,
+
+The computing lab scheduled for Friday, December 4, at 1 p.m. is canceled because our usual room is being serviced. We will meet instead on Monday, December 7, at 2 p.m. in Technology Hall, Room 118.
+
+The lab instructions are unchanged. Bring your laptop with Python installed, and upload your completed worksheet by 8 p.m. Monday. I will record a walkthrough for anyone whose work schedule prevents attendance.
+
+Dr. Nwosu",0
+N009,Professor,Professor Bennett <bennett@campus.example.com>,Additional Office Hours Before the Exam,"Hi class,
+
+I am adding office hours on Tuesday, December 1, from 1 to 2:30 p.m. in my office, Humanities 314. You can drop in without an appointment to ask about the practice exam or the last two lecture topics.
+
+Regular Thursday office hours will still take place. If you need a private appointment, send me an email with two possible meeting times.
+
+Best,
+Professor Bennett",0
+N010,Professor,Professor Alvarez <alvarez@campus.example.com>,Team Presentations: Timing and Slide Deadline,"Dear CS 301 teams,
+
+Project presentations begin Thursday, December 10, at 3 p.m. in Room 214. Each team has eight minutes to present and two minutes for questions. Please make sure every team member speaks at least once.
+
+Upload your slides to Canvas by noon on Wednesday, December 9. Bring a backup copy on your laptop, and focus on the experiment design, baseline comparison, and one result your team learned from.
+
+Professor Alvarez",0
+N011,Subscription,ByteBrief Weekly <digest@bytebrief.example.com>,"This Week in Software: APIs, Testing, and Accessibility","Hello subscriber,
+
+This week's ByteBrief edition covers three topics: a beginner's guide to API rate limits, a comparison of unit tests and integration tests, and practical checks for keyboard accessibility. The accessibility article includes a five-minute checklist for student projects.
+
+Our live reader Q&A is Thursday, December 3, at 7 p.m. Eastern. You can read the full issue in your subscriber dashboard at https://example.com/bytebrief/weekly.
+
+Thanks for reading!
+The ByteBrief Team",0
+N012,Subscription,StreamNest Billing <billing@streamnest.example.com>,Your Streaming Subscription Renews December 14,"Hello,
+
+Your StreamNest Standard subscription is scheduled to renew on Monday, December 14, for $8.99 plus applicable taxes. Your current plan includes two simultaneous streams and offline downloads on mobile devices.
+
+If you want to change or cancel your plan before renewal, use the account settings page by December 13. No action is needed if you want to continue your subscription.
+
+StreamNest Billing",0
+N013,Subscription,CloudPocket <updates@cloudpocket.example.com>,Storage Usage Update: 85% Full,"Hi,
+
+You're currently using 8.5 GB of the 10 GB included in your CloudPocket Basic plan. Most of your storage is being used by device backups, followed by photos and shared documents.
+
+You can free up space by reviewing older backups at https://example.com/cloudpocket/storage. Your current files are still accessible, and no files will be deleted automatically because of this notice. We'll send another alert if you reach 95%.
+
+CloudPocket Support",0
+N014,Subscription,The Design Loop <newsletter@designloop.example.com>,New Podcast Episode: Designing Clear Error Messages,"Hi there,
+
+A new 42-minute episode of The Design Loop is available today. This week, two UX researchers explain how to write error messages that tell users what happened and what they can do next. They also discuss common mistakes in login and checkout forms.
+
+The episode transcript and three recommended articles are in your subscriber library at https://example.com/designloop/episodes. Our next episode is scheduled for Tuesday, December 8.
+
+Enjoy listening!",0
+N015,Subscription,Campus Career Digest <digest@careerhub.example.com>,Career Events for the First Week of December,"Hello student,
+
+Your weekly career digest includes a résumé review session on Wednesday, December 2, at noon in Student Center Room 110 and a virtual software-engineering panel on Thursday, December 3, at 6 p.m. The résumé session has walk-in appointments, while the panel requires registration.
+
+You can see the speakers and reserve a spot at https://example.com/careerhub/events. Registration for the panel closes at 4 p.m. Thursday.
+
+CareerHub Team",0
+N016,Promotion,Northstar Electronics <offers@northstarelectronics.example.com>,20% Off Accessories Through Sunday,"Hi shopper,
+
+Our winter accessories event is running through Sunday, December 6. Use code TECH20 at checkout for 20% off qualifying headphones, charging cables, and laptop sleeves on orders of $50 or more. The discount does not apply to gift cards or clearance items.
+
+Browse eligible items at https://example.com/northstar/accessories. Standard shipping is free on orders over $75 after discounts.
+
+Northstar Electronics",0
+N017,Promotion,Page & Pine Books <deals@pageandpine.example.com>,A Student Book Coupon for December,"Hello readers,
+
+Here's a little help with your end-of-semester reading list. Use code READ15 to take 15% off one regular-priced book from December 1 through December 7. The coupon works online or at our campus-area store, but it cannot be combined with other offers.
+
+You can also choose free store pickup at checkout. Visit https://example.com/pageandpine/books for our current selection.
+
+Happy reading,
+Page & Pine Books",0
+N018,Promotion,Beanhouse Rewards <rewards@beanhouse.example.com>,"Buy One, Get One Coffee This Thursday","Hi rewards member,
+
+On Thursday, December 3, buy any medium or large brewed coffee and get a second brewed coffee of equal or lesser value free. Show your Beanhouse Rewards barcode at the register to redeem the offer.
+
+The promotion is valid from 7 a.m. to 11 a.m. at participating locations only and excludes bottled drinks. You can find your barcode in the rewards app.
+
+See you soon!",0
+N019,Promotion,Harbor & Thread <promos@harborandthread.example.com>,Outerwear Sale Ends December 7,"Hello,
+
+Our early winter sale includes 25% off selected jackets, hoodies, and raincoats through Monday, December 7. Sale prices will appear automatically in your cart; no coupon code is needed. Returns are accepted within 30 days for unworn items with tags.
+
+Orders of $60 or more qualify for free standard shipping. Visit https://example.com/harborandthread/outerwear to see eligible styles and sizes.
+
+Harbor & Thread",0
+N020,Promotion,FreshFork Meals <hello@freshfork.example.com>,Save $15 on Your First Meal Box,"Hi there,
+
+Thinking about easier dinners during finals? New FreshFork customers can use code FIRST15 to save $15 on their first meal box ordered by December 10. Each box contains ingredients and recipe cards for three dinners serving two people.
+
+Shipping fees are shown at checkout, and the offer applies to first orders only. You can review the weekly menu and dietary options at https://example.com/freshfork/menu.
+
+FreshFork Team",0
+N021,Friends & Family,Alex Rivera <alex.rivera@personal.example.com>,Study Group at the Library on Saturday,"Hey!
+
+A few of us are meeting at the library on Saturday, December 5, at 1 p.m. to review Chapters 6 through 8 before the exam. We reserved a table on the second floor near the tutoring center.
+
+I'll bring the practice problems, and Priya said she'll bring her notes from Tuesday's lecture. If you can, bring the formula sheet we made in class. We should be done around 3:30.
+
+—Alex",0
+N022,Friends & Family,Mom <mom@family.example.com>,Family Dinner Next Saturday,"Hi sweetheart,
+
+We're having family dinner at our place on Saturday, December 12, at 6 p.m. Your aunt and cousins are coming, and we're making baked pasta and a big salad.
+
+Could you bring something for dessert? No need to make anything complicated. Let me know by Thursday if your internship schedule will keep you late so we can save you a plate.
+
+Love,
+Mom",0
+N023,Friends & Family,Taylor Brooks <taylor.brooks@personal.example.com>,Utilities for November,"Hey roommate,
+
+The November water bill came in at $48, so our halves are $24 each. Electricity is already covered because I paid it last week, and we can settle that one when the next bill arrives.
+
+Could you send me the $24 by Saturday, December 5? I put the statement on the kitchen counter if you want to check the total. Thanks!
+
+Taylor",0
+N024,Friends & Family,Sam <sam@family.example.com>,Pickup Plans for My December Flight,"Hey!
+
+My flight lands Friday, December 18, at 7:45 p.m. at Terminal 2. I'll have one carry-on, so I should be outside near Door D by about 8:05 if the flight is on time.
+
+Can you pick me up? I'll text when we land, and I'll let you know right away if the airline sends a delay notice. We can grab dinner on the way home if you're hungry.
+
+—Sam",0
+N025,Friends & Family,Uncle Chris <chris@family.example.com>,Holiday Gift Exchange Details,"Hi everyone,
+
+Our family gift exchange is on Sunday, December 20, at 2 p.m. at Grandma's house. We're keeping the spending limit at $20 per person, and gifts should be wrapped but not labeled with a name.
+
+Please reply by Thursday, December 10, so I know how many people are joining. If you have any food allergies, include those in your reply and we'll adjust the snack table.
+
+See you soon,
+Chris",0
