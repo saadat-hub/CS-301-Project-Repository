@@ -1,0 +1,186 @@
+﻿email_id,category,sender,subject,body,label
+N026,Work,Priya Shah <priya.shah@astertech.example.com>,Code Freeze Before the Holiday Release,"Hi team,
+
+The code freeze for the holiday release begins Friday, December 11, at 6 p.m. After that point, any merge into the release branch needs approval from me as release manager. The release itself is scheduled for Tuesday, December 15.
+
+Please finish open pull requests and update the status of your tickets by noon on Thursday, December 10. If something will not make the freeze, move it to the January milestone instead of rushing it.
+
+Thanks,
+Priya",0
+N027,Work,Finance Team <accounts@astertech.example.com>,Expense Reports for November Travel,"Hello,
+
+Expense reports for November travel are due Monday, December 7, at 5 p.m. through the expense portal. Attach an itemized receipt for any purchase over $25. Mileage will be reimbursed at the rate posted on the portal.
+
+Reports submitted after the deadline will be processed in the January payment cycle instead of December. Contact the Finance Team if a receipt was lost so we can tell you which form to use.
+
+Finance Team",0
+N028,Work,Marcus Chen <marcus.chen@astertech.example.com>,Intern Lunch and Learn: Writing Good Tests,"Hi interns,
+
+Our next lunch and learn is Thursday, December 10, at noon in Conference Room Maple. I will walk through how to write unit tests that are easy to read and catch real bugs. Lunch will be provided.
+
+Please RSVP through the calendar invite by Tuesday, December 8, so we can order enough food. If you can, bring one test you wrote this semester that you would like feedback on.
+
+See you there,
+Marcus",0
+N029,Work,Security Team <security@astertech.example.com>,Annual Security Training Due December 11,"Hello,
+
+Everyone must complete the annual security awareness training by Friday, December 11. The training is a 30-minute online module in the learning portal, and you can pause and resume it at any time.
+
+Accounts that have not completed the module by the deadline will lose VPN access until it is finished. As a reminder, never share your password; the Security Team will never ask for it by email.
+
+Security Team",0
+N030,Work,Dana Okafor <dana.okafor@astertech.example.com>,North Parking Lot Closed Friday,"Hi all,
+
+The north parking lot will be closed on Friday, December 11, from 7 a.m. to 3 p.m. for repaving. Please park in the south garage, where levels 2 and 3 are reserved for our staff that day.
+
+Your badge will open the south garage gate. A shuttle will run every 15 minutes between the garage and the main entrance of Building A.
+
+Thanks,
+Dana, Facilities",0
+N031,Professor,Professor Alvarez <alvarez@campus.example.com>,CS 301 Final Project Report Guidelines,"Dear CS 301 teams,
+
+Your final project report is due Monday, December 14, at 11:59 p.m. on Canvas. Reports should be 6 to 8 pages and include a baseline comparison table, at least one ablation, and a short error analysis.
+
+Submit one report per team, and include a link to your code repository with a README that explains how to run your experiments. The grading rubric is posted in the Final Project module.
+
+Professor Alvarez",0
+N032,Professor,Professor Kim <kim@campus.example.com>,Final Exam Location and Rules,"Hello everyone,
+
+The final exam is Wednesday, December 16, from 8 to 10 a.m. in Lecture Hall B. The exam is closed book, but you may bring one double-sided sheet of handwritten notes.
+
+Basic calculators are allowed. Phones must be turned off and stored in your bag during the exam. Please bring your student ID, since we will check it when you turn in your exam.
+
+Professor Kim",0
+N033,Professor,Dr. Nwosu <nwosu@campus.example.com>,Lab 9 Grades Posted,"Students,
+
+Grades for Lab 9 are now posted on Canvas. The class average was 86, and most lost points came from missing axis labels on the plots.
+
+If you believe a question was graded incorrectly, submit a regrade request as a Canvas comment by Friday, December 11, at 5 p.m. Name the specific question and explain why you think the grade should change.
+
+Dr. Nwosu",0
+N034,Professor,Professor Bennett <bennett@campus.example.com>,Class Canceled Thursday,"Hi class,
+
+Our class on Thursday, December 3, is canceled because I will be traveling to a conference. I have posted a recorded lecture on Canvas; please watch it by Tuesday, December 8, since we will build on it in class.
+
+The short reading quiz is still due Monday, December 7, at 9 a.m. If you have questions while I am away, post them on the class discussion board.
+
+Best,
+Professor Bennett",0
+N035,Professor,Professor Ortiz <ortiz@campus.example.com>,Course Evaluation Reminder,"Dear students,
+
+Course evaluations are open until Sunday, December 13, at 11:59 p.m. They are anonymous and take about ten minutes. You can find the form at https://example.com/campus/evaluations.
+
+If at least 80% of the class responds, everyone will get their lowest quiz score dropped. Your comments help me improve the course for next year.
+
+Thank you,
+Professor Ortiz",0
+N036,Subscription,ParcelPoint Shipping <tracking@parcelpoint.example.com>,Your Package Is Out for Delivery,"Hello,
+
+Your order #48213, a wireless keyboard, is out for delivery today, Monday, December 7. The expected delivery window is between 2 and 6 p.m.
+
+No signature is required, and the package will be left at your front door. You can follow the driver's progress at https://example.com/parcelpoint/track.
+
+ParcelPoint Shipping",0
+N037,Subscription,GymFlex <billing@gymflex.example.com>,Your December Membership Invoice,"Hi,
+
+Invoice #GF-1215 for your GymFlex Student membership is ready. The amount of $29.99 will be charged to your card ending in 4417 on Tuesday, December 15.
+
+Holiday hours: all GymFlex locations will be closed on December 25. If you will be away over break, you can freeze your membership in the app for up to two months at no charge.
+
+GymFlex Billing",0
+N038,Subscription,CodeCamp Online <learn@codecamp.example.com>,Your Free Trial Ends Soon,"Hi there,
+
+Your 7-day free trial of CodeCamp Pro ends on Wednesday, December 9. After that, your plan will renew at $12.99 per month unless you cancel.
+
+You can cancel anytime from your account settings. Your course progress and certificates will be saved even if you return to the free plan.
+
+Happy learning,
+The CodeCamp Team",0
+N039,Subscription,Campus Bookstore <orders@campusbookstore.example.com>,Textbook Rental Return Reminder,"Hello,
+
+Your rental copy of Introduction to Machine Learning must be returned by Friday, December 18. You can return it at the bookstore counter or ship it back with the prepaid label in your account.
+
+Books that are not returned by the deadline will be charged the full replacement price of $112. Please remove any sticky notes before returning the book.
+
+Campus Bookstore",0
+N040,Subscription,City Transit Alerts <alerts@citytransit.example.com>,Route 12 Detour This Weekend,"Hello rider,
+
+Route 12 buses will detour on Saturday, December 12, and Sunday, December 13, because of bridge work. Buses will skip the Oak Street and 5th Avenue stops; please use the temporary stop on Maple Street instead.
+
+Service hours and frequency are not changing, and student passes remain valid. Live arrival times are available in the City Transit app.
+
+City Transit",0
+N041,Promotion,PixelPeak Games <deals@pixelpeak.example.com>,Winter Sale: Up to 40% Off,"Hi player,
+
+Our winter sale is live through Sunday, December 20. Selected games are up to 40% off, and the discounted price appears on each game's store page. No code is needed.
+
+Sale prices cannot be combined with gift-card promotions. Browse the sale at https://example.com/pixelpeak/winter.
+
+PixelPeak Games",0
+N042,Promotion,Sunny Side Pizza <offers@sunnysidepizza.example.com>,Two Medium Pizzas for $18 on Tuesdays,"Hi pizza fan,
+
+Every Tuesday in December, get two medium one-topping pizzas for $18. The deal is for pickup orders only; delivery is not included.
+
+Order online with code TWOFER18 or ask for the Tuesday deal at the counter. Extra toppings are $1.50 each.
+
+Sunny Side Pizza",0
+N043,Promotion,FitGear Outlet <promos@fitgear.example.com>,Free Shipping on Running Shoes,"Hello runner,
+
+Through Wednesday, December 9, standard shipping is free on all running shoes with no minimum order. Express shipping is still available for $9.99.
+
+Not sure about the fit? Exchanges are accepted within 45 days for unworn shoes. See this week's styles at https://example.com/fitgear/running.
+
+FitGear Outlet",0
+N044,Promotion,Lumen Mobile <offers@lumenmobile.example.com>,Student Plan: First Month for $10,"Hi,
+
+New lines on our Student Unlimited plan pay just $10 for the first month. After that, the plan is $35 per month and includes unlimited talk, text, and data.
+
+You will need a valid student email address to sign up. This offer ends December 31. Learn more at https://example.com/lumen/student.
+
+Lumen Mobile",0
+N045,Promotion,Brightside Cinemas <rewards@brightsidecinemas.example.com>,Half-Price Tickets on Wednesday,"Hi movie lover,
+
+On Wednesday, December 16, tickets for all standard 2D showings are half price. IMAX and 3D showings are not included.
+
+The offer is limited to four tickets per Brightside Rewards account. Reserve seats in the app or at the box office.
+
+Brightside Cinemas",0
+N046,Friends & Family,Jordan Kim <jordan.kim@personal.example.com>,Carpool to the Concert Friday,"Hey!
+
+For the concert on Friday, December 11, I'll pick you up at 6:15 p.m. outside your dorm. The show starts at 7:30, so that should give us time to park.
+
+Have your ticket ready on your phone. Gas and parking come to about $12, so it's $6 each.
+
+—Jordan",0
+N047,Friends & Family,Dad <dad@family.example.com>,Car Inspection Reminder,"Hi kiddo,
+
+Your car's inspection sticker expires on December 31, so I booked an appointment for Saturday, December 19, at 10 a.m. at Main Street Auto.
+
+Bring the registration and your insurance card from the glove box. I'll meet you there, and we can get breakfast first if you want.
+
+Love,
+Dad",0
+N048,Friends & Family,Riley Chen <riley.chen@personal.example.com>,Birthday Dinner for Jess,"Hi!
+
+We're planning a surprise birthday dinner for Jess on Saturday, December 12, at 7 p.m. at Luna Thai. It's a surprise, so please don't mention it to her.
+
+We're covering Jess's meal, so could you send me $15 through the payment app by Thursday? Let me know if you can make it.
+
+Thanks,
+Riley",0
+N049,Friends & Family,Grandma <grandma@family.example.com>,Thank You for the Visit,"Hi sweetie,
+
+Thank you for visiting last weekend. I saved some of the leftover cookies for you.
+
+Let's bake together on Sunday, December 20, at 11 a.m., before the family gift exchange. I'll have all the ingredients ready, so just bring your apron.
+
+Love,
+Grandma",0
+N050,Friends & Family,Casey Morgan <casey.morgan@personal.example.com>,Apartment Lease Renewal,"Hey roommate,
+
+The landlord needs our signed lease renewal form by Tuesday, December 15. Starting in February, the total rent goes up from $1,400 to $1,450 a month, so our halves will be $725 each.
+
+The form is on the kitchen counter. Please sign it, and I'll drop it off at the leasing office.
+
+Thanks,
+Casey",0
