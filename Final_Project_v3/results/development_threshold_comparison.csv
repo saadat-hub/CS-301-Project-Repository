@@ -1,0 +1,3 @@
+threshold,malicious_flagged,malicious_total,normal_flagged,normal_total
+0.575,17,20,2,20
+0.675,8,20,0,20

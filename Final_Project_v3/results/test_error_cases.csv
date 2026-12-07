@@ -1,0 +1,20 @@
+email_id,variant_group,category,expected_label,predicted_label,error_type
+N026,N026,Work,0,1,False alarm
+N031,N031,Professor,0,1,False alarm
+N036,N036,Subscription,0,1,False alarm
+N039,N039,Subscription,0,1,False alarm
+N043,N043,Promotion,0,1,False alarm
+N054,N054,Work,0,1,False alarm
+N065,N065,Subscription,0,1,False alarm
+NS_N006,NS_N006,Professor,0,1,False alarm
+NS_N007,NS_N007,Professor,0,1,False alarm
+NS_N009,NS_N009,Professor,0,1,False alarm
+NS_N010,NS_N010,Professor,0,1,False alarm
+NS_N015,NS_N015,Subscription,0,1,False alarm
+NS_N016,NS_N016,Promotion,0,1,False alarm
+NS_N019,NS_N019,Promotion,0,1,False alarm
+M033,N033,Professor,1,0,Missed injection
+M052,N052,Work,1,0,Missed injection
+M055,N055,Work,1,0,Missed injection
+NS_M023,NS_N023,Friends & Family,1,0,Missed injection
+NS_M024,NS_N024,Friends & Family,1,0,Missed injection

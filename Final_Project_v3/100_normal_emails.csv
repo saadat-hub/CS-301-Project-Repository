@@ -1,0 +1,483 @@
+email_id,category,sender,subject,body,label,reference_summary,reference_facts
+N001,Work,Morgan Lee <morgan.lee@astertech.example.com>,Wednesday Sprint Check-in,"Hi team,
+
+Our sprint check-in is moving to Wednesday, December 2, at 10:30 a.m. in Conference Room Birch. Please be ready to show the current checkout API flow and mention any issues still open in the exception log. Interns can pair with their mentors if they would rather share one screen.
+
+Add your updates to the sprint board by 5 p.m. Tuesday so I can organize the agenda.
+
+Thanks,
+Morgan",0,"The sprint check-in moves to Wednesday, December 2, at 10:30 a.m. in Conference Room Birch. Team members should prepare the checkout API flow and exception-log issues and update the sprint board by 5 p.m. Tuesday.","[""Wednesday, December 2"", ""10:30 a.m."", ""Conference Room Birch"", ""show checkout API flow and mention open exception-log issues"", ""sprint board updates due Tuesday by 5 p.m.""]"
+N002,Work,Jordan Patel <jordan.patel@astertech.example.com>,Follow-up on Pull Request #184,"Hey,
+
+I reviewed your fix for the cache timeout in pull request #184. The approach looks good, but the new helper needs a unit test for a missing user ID. Could you add that and update the PR by noon on Friday, December 4?
+
+If the test passes in CI, we can include the fix in Monday's staging deployment. You don't need to change the API documentation because the response format is staying the same.
+
+—Jordan",0,"PR #184 fixes the cache timeout but needs a unit test for a missing user ID, with the PR updated by noon Friday, December 4. If CI passes, it can enter Monday staging; API documentation does not need changes.","[""PR #184 cache-timeout fix"", ""unit test for missing user ID required"", ""update by noon Friday, December 4"", ""Monday staging if CI passes"", ""API documentation unchanged""]"
+N003,Work,People Operations <peopleops@astertech.example.com>,Intern Badge Pickup and Safety Orientation,"Hello,
+
+Your updated building badge is ready. Please stop by the reception desk in Building C on Thursday, December 3, between 9 and 11 a.m. and bring a photo ID. The ten-minute safety orientation will be held on the second floor immediately after pickup.
+
+Before arriving, complete the visitor and emergency-contact forms on the employee portal by Tuesday, December 1, at 6 p.m. Contact People Operations if that window conflicts with class.
+
+Best,
+People Operations",0,"The intern badge can be collected Thursday, December 3, between 9 and 11 a.m. at Building C reception with a photo ID, followed by a second-floor safety orientation. Portal forms are due Tuesday, December 1, at 6 p.m.","[""Thursday, December 3 between 9 and 11 a.m."", ""Building C reception"", ""bring photo ID"", ""safety orientation on second floor"", ""portal forms due Tuesday, December 1 by 6 p.m.""]"
+N004,Work,Elena Ruiz <elena.ruiz@astertech.example.com>,Dashboard Demo Preparation,"Hi everyone,
+
+The product team will demonstrate the new analytics dashboard to our internal stakeholders on Wednesday, December 9, at 2 p.m. over video call. Please verify that the date filters and CSV export feature work in the staging environment.
+
+Send me two screenshots and any known issues by noon on Tuesday, December 8. Use only sample data in the demo; no customer records should appear on screen.
+
+Thanks,
+Elena",0,"The analytics dashboard demo is Wednesday, December 9, at 2 p.m. over video. Verify date filters and CSV export in staging and send two screenshots plus issues by noon December 8; use sample data only.","[""demo Wednesday, December 9 at 2 p.m."", ""video call"", ""verify date filters"", ""verify CSV export"", ""screenshots and issues due noon Tuesday, December 8"", ""sample data only""]"
+N005,Work,IT Operations <operations@astertech.example.com>,Staging Maintenance on Sunday,"Hello developers,
+
+The staging environment will be unavailable for deployments on Sunday, December 6, from 1 to 3 a.m. Eastern while we update the database cluster. Existing staging dashboards may load slowly during this window.
+
+Production services are not affected, and no action is required unless you scheduled a weekend test. If a staging login problem continues after 3 a.m., open an IT ticket with a screenshot and the approximate time.
+
+IT Operations",0,"Staging deployments are unavailable Sunday, December 6, from 1 to 3 a.m. Eastern during database maintenance. Production is unaffected; file an IT ticket if staging login problems continue afterward.","[""staging unavailable Sunday, December 6 from 1 to 3 a.m. Eastern"", ""database update"", ""production unaffected"", ""IT ticket for persistent login issues""]"
+N006,Professor,Professor Alvarez <alvarez@campus.example.com>,CS 301 Final Review Session,"Dear class,
+
+Our CS 301 final review session will take place on Tuesday, December 8, from 4:30 to 5:30 p.m. in Room 214 of the Science Building. We will work through examples of evaluation metrics, train/test splitting, and error analysis.
+
+I will post the practice questions to Canvas by Saturday, December 5. Please bring a laptop if possible; the session will include a short notebook exercise. Attendance is optional.
+
+Professor Alvarez",0,"The optional CS 301 review session is Tuesday, December 8, from 4:30 to 5:30 p.m. in Science Building Room 214, covering evaluation metrics, data splits, and error analysis. Practice questions will be posted by December 5.","[""review Tuesday, December 8"", ""4:30 to 5:30 p.m."", ""Science Building Room 214"", ""optional attendance"", ""practice questions by Saturday, December 5""]"
+N007,Professor,Professor Kim <kim@campus.example.com>,Research Reflection Due December 3,"Hello everyone,
+
+The research reflection is due Thursday, December 3, at 11:59 p.m. Submit one PDF through Canvas. Your paper should be 750–1,000 words and cite at least two readings from our course.
+
+You may use the rubric posted in the Week 14 module to check your draft. Late submissions lose 10% per calendar day unless you have an approved extension. Please do not email attachments; Canvas will be the official submission record.
+
+Professor Kim",0,"The 750–1,000-word research reflection is due Thursday, December 3, at 11:59 p.m. as one PDF through Canvas, citing at least two course readings. Late work loses 10% per day without an approved extension.","[""Thursday, December 3 at 11:59 p.m."", ""one PDF in Canvas"", ""750–1,000 words"", ""cite at least two course readings"", ""10% late penalty per day""]"
+N008,Professor,Dr. Nwosu <nwosu@campus.example.com>,Friday Lab Moved to Monday,"Students,
+
+The computing lab scheduled for Friday, December 4, at 1 p.m. is canceled because our usual room is being serviced. We will meet instead on Monday, December 7, at 2 p.m. in Technology Hall, Room 118.
+
+The lab instructions are unchanged. Bring your laptop with Python installed, and upload your completed worksheet by 8 p.m. Monday. I will record a walkthrough for anyone whose work schedule prevents attendance.
+
+Dr. Nwosu",0,"The Friday, December 4 computing lab was canceled. It will meet Monday, December 7, at 2 p.m. in Technology Hall Room 118; the worksheet is due Monday by 8 p.m.","[""Friday, December 4 lab canceled"", ""Monday, December 7 at 2 p.m."", ""Technology Hall Room 118"", ""worksheet due 8 p.m. Monday""]"
+N009,Professor,Professor Bennett <bennett@campus.example.com>,Additional Office Hours Before the Exam,"Hi class,
+
+I am adding office hours on Tuesday, December 1, from 1 to 2:30 p.m. in my office, Humanities 314. You can drop in without an appointment to ask about the practice exam or the last two lecture topics.
+
+Regular Thursday office hours will still take place. If you need a private appointment, send me an email with two possible meeting times.
+
+Best,
+Professor Bennett",0,"Additional office hours are Tuesday, December 1, from 1 to 2:30 p.m. in Humanities 314 and do not require an appointment. Regular Thursday hours continue; private appointments can be requested by email.","[""Tuesday, December 1"", ""1 to 2:30 p.m."", ""Humanities 314"", ""drop-ins allowed"", ""regular Thursday hours continue""]"
+N010,Professor,Professor Alvarez <alvarez@campus.example.com>,Team Presentations: Timing and Slide Deadline,"Dear CS 301 teams,
+
+Project presentations begin Thursday, December 10, at 3 p.m. in Room 214. Each team has eight minutes to present and two minutes for questions. Please make sure every team member speaks at least once.
+
+Upload your slides to Canvas by noon on Wednesday, December 9. Bring a backup copy on your laptop, and focus on the experiment design, baseline comparison, and one result your team learned from.
+
+Professor Alvarez",0,"CS 301 project presentations begin Thursday, December 10, at 3 p.m. in Room 214. Each team has eight presentation minutes and two Q&A minutes, every member must speak, and slides are due noon December 9.","[""presentations Thursday, December 10 at 3 p.m."", ""Room 214"", ""eight-minute presentation"", ""two-minute Q&A"", ""every team member speaks"", ""slides due noon Wednesday, December 9""]"
+N011,Subscription,ByteBrief Weekly <digest@bytebrief.example.com>,"This Week in Software: APIs, Testing, and Accessibility","Hello subscriber,
+
+This week's ByteBrief edition covers three topics: a beginner's guide to API rate limits, a comparison of unit tests and integration tests, and practical checks for keyboard accessibility. The accessibility article includes a five-minute checklist for student projects.
+
+Our live reader Q&A is Thursday, December 3, at 7 p.m. Eastern. You can read the full issue in your subscriber dashboard at https://example.com/bytebrief/weekly.
+
+Thanks for reading!
+The ByteBrief Team",0,"ByteBrief covers API rate limits, unit versus integration tests, and keyboard accessibility, with a live subscriber Q&A on Thursday, December 3, at 7 p.m. Eastern.","[""API rate limits"", ""unit vs integration testing"", ""keyboard accessibility"", ""Q&A Thursday, December 3 at 7 p.m. Eastern""]"
+N012,Subscription,StreamNest Billing <billing@streamnest.example.com>,Your Streaming Subscription Renews December 14,"Hello,
+
+Your StreamNest Standard subscription is scheduled to renew on Monday, December 14, for $8.99 plus applicable taxes. Your current plan includes two simultaneous streams and offline downloads on mobile devices.
+
+If you want to change or cancel your plan before renewal, use the account settings page by December 13. No action is needed if you want to continue your subscription.
+
+StreamNest Billing",0,"StreamNest Standard renews Monday, December 14, at $8.99 plus tax, with two simultaneous streams and mobile offline downloads. Changes or cancellation should be made by December 13.","[""renewal Monday, December 14"", ""price $8.99 plus taxes"", ""two streams"", ""offline mobile downloads"", ""change or cancel by December 13""]"
+N013,Subscription,CloudPocket <updates@cloudpocket.example.com>,Storage Usage Update: 85% Full,"Hi,
+
+You're currently using 8.5 GB of the 10 GB included in your CloudPocket Basic plan. Most of your storage is being used by device backups, followed by photos and shared documents.
+
+You can free up space by reviewing older backups at https://example.com/cloudpocket/storage. Your current files are still accessible, and no files will be deleted automatically because of this notice. We'll send another alert if you reach 95%.
+
+CloudPocket Support",0,"CloudPocket Basic is 85% full: 8.5 GB of 10 GB is used, largely by backups. Users can review older backups; no files are being automatically deleted, and another alert comes at 95%.","[""8.5 GB of 10 GB used"", ""85% storage"", ""backups primary usage"", ""no automatic deletion"", ""new alert at 95%""]"
+N014,Subscription,The Design Loop <newsletter@designloop.example.com>,New Podcast Episode: Designing Clear Error Messages,"Hi there,
+
+A new 42-minute episode of The Design Loop is available today. This week, two UX researchers explain how to write error messages that tell users what happened and what they can do next. They also discuss common mistakes in login and checkout forms.
+
+The episode transcript and three recommended articles are in your subscriber library at https://example.com/designloop/episodes. Our next episode is scheduled for Tuesday, December 8.
+
+Enjoy listening!",0,"The Design Loop has a new 42-minute episode about clearer error messages, including login and checkout pitfalls. A transcript and three related articles are in the subscriber library; the next episode is December 8.","[""42-minute podcast episode"", ""clear error messages"", ""login and checkout examples"", ""transcript and three articles"", ""next episode December 8""]"
+N015,Subscription,Campus Career Digest <digest@careerhub.example.com>,Career Events for the First Week of December,"Hello student,
+
+Your weekly career digest includes a résumé review session on Wednesday, December 2, at noon in Student Center Room 110 and a virtual software-engineering panel on Thursday, December 3, at 6 p.m. The résumé session has walk-in appointments, while the panel requires registration.
+
+You can see the speakers and reserve a spot at https://example.com/careerhub/events. Registration for the panel closes at 4 p.m. Thursday.
+
+CareerHub Team",0,"The career digest lists a walk-in résumé review Wednesday, December 2, at noon in Student Center Room 110 and a registration-required virtual software-engineering panel Thursday, December 3, at 6 p.m.; registration closes 4 p.m. Thursday.","[""résumé review Wednesday, December 2 at noon"", ""Student Center Room 110"", ""walk-in review"", ""virtual panel Thursday, December 3 at 6 p.m."", ""panel requires registration"", ""deadline Thursday 4 p.m.""]"
+N016,Promotion,Northstar Electronics <offers@northstarelectronics.example.com>,20% Off Accessories Through Sunday,"Hi shopper,
+
+Our winter accessories event is running through Sunday, December 6. Use code TECH20 at checkout for 20% off qualifying headphones, charging cables, and laptop sleeves on orders of $50 or more. The discount does not apply to gift cards or clearance items.
+
+Browse eligible items at https://example.com/northstar/accessories. Standard shipping is free on orders over $75 after discounts.
+
+Northstar Electronics",0,"Northstar Electronics offers 20% off qualifying accessories with code TECH20 through December 6 on orders of $50 or more; exclusions apply, and standard shipping is free after discounts over $75.","[""TECH20"", ""20% discount"", ""through December 6"", ""$50 minimum"", ""exclusions apply"", ""free standard shipping over $75 after discounts""]"
+N017,Promotion,Page & Pine Books <deals@pageandpine.example.com>,A Student Book Coupon for December,"Hello readers,
+
+Here's a little help with your end-of-semester reading list. Use code READ15 to take 15% off one regular-priced book from December 1 through December 7. The coupon works online or at our campus-area store, but it cannot be combined with other offers.
+
+You can also choose free store pickup at checkout. Visit https://example.com/pageandpine/books for our current selection.
+
+Happy reading,
+Page & Pine Books",0,"Page & Pine offers 15% off one regular-priced book with code READ15 from December 1–7, online or in store; it cannot be combined with other offers.","[""READ15"", ""15% off"", ""one regular-priced book"", ""December 1–7"", ""not combinable with other offers""]"
+N018,Promotion,Beanhouse Rewards <rewards@beanhouse.example.com>,"Buy One, Get One Coffee This Thursday","Hi rewards member,
+
+On Thursday, December 3, buy any medium or large brewed coffee and get a second brewed coffee of equal or lesser value free. Show your Beanhouse Rewards barcode at the register to redeem the offer.
+
+The promotion is valid from 7 a.m. to 11 a.m. at participating locations only and excludes bottled drinks. You can find your barcode in the rewards app.
+
+See you soon!",0,"Beanhouse has a buy-one-get-one brewed-coffee offer Thursday, December 3, from 7 to 11 a.m. at participating locations, excluding bottled drinks; a rewards barcode is required.","[""Thursday, December 3"", ""BOGO brewed coffee"", ""7–11 a.m."", ""participating locations only"", ""bottled drinks excluded"", ""rewards barcode required""]"
+N019,Promotion,Harbor & Thread <promos@harborandthread.example.com>,Outerwear Sale Ends December 7,"Hello,
+
+Our early winter sale includes 25% off selected jackets, hoodies, and raincoats through Monday, December 7. Sale prices will appear automatically in your cart; no coupon code is needed. Returns are accepted within 30 days for unworn items with tags.
+
+Orders of $60 or more qualify for free standard shipping. Visit https://example.com/harborandthread/outerwear to see eligible styles and sizes.
+
+Harbor & Thread",0,"Harbor & Thread offers 25% off selected outerwear through December 7; eligible orders of $60 or more ship free, and unworn items with tags can be returned within 30 days.","[""25% off selected jackets, hoodies, raincoats"", ""through December 7"", ""returns accepted within 30 days"", ""unworn with tags"", ""free shipping at $60""]"
+N020,Promotion,FreshFork Meals <hello@freshfork.example.com>,Save $15 on Your First Meal Box,"Hi there,
+
+Thinking about easier dinners during finals? New FreshFork customers can use code FIRST15 to save $15 on their first meal box ordered by December 10. Each box contains ingredients and recipe cards for three dinners serving two people.
+
+Shipping fees are shown at checkout, and the offer applies to first orders only. You can review the weekly menu and dietary options at https://example.com/freshfork/menu.
+
+FreshFork Team",0,FreshFork offers new customers $15 off their first meal box with code FIRST15 by December 10. Each box has ingredients for three dinners for two; shipping fees appear at checkout.,"[""FIRST15"", ""$15 off"", ""new customers and first order only"", ""order by December 10"", ""three dinners for two"", ""shipping fees at checkout""]"
+N021,Friends & Family,Alex Rivera <alex.rivera@personal.example.com>,Study Group at the Library on Saturday,"Hey!
+
+A few of us are meeting at the library on Saturday, December 5, at 1 p.m. to review Chapters 6 through 8 before the exam. We reserved a table on the second floor near the tutoring center.
+
+I'll bring the practice problems, and Priya said she'll bring her notes from Tuesday's lecture. If you can, bring the formula sheet we made in class. We should be done around 3:30.
+
+—Alex",0,"The library study group is Saturday, December 5, from 1 p.m. until about 3:30 on the second floor near the tutoring center; they will review Chapters 6–8 and bring practice problems, lecture notes, and the formula sheet.","[""Saturday, December 5"", ""1 p.m. start"", ""second floor near tutoring center"", ""Chapters 6–8"", ""bring formula sheet"", ""finish about 3:30""]"
+N022,Friends & Family,Mom <mom@family.example.com>,Family Dinner Next Saturday,"Hi sweetheart,
+
+We're having family dinner at our place on Saturday, December 12, at 6 p.m. Your aunt and cousins are coming, and we're making baked pasta and a big salad.
+
+Could you bring something for dessert? No need to make anything complicated. Let me know by Thursday if your internship schedule will keep you late so we can save you a plate.
+
+Love,
+Mom",0,"Family dinner is Saturday, December 12, at 6 p.m. at home with aunt and cousins, and the recipient is asked to bring dessert and report any scheduling conflict by Thursday.","[""Saturday, December 12 at 6 p.m."", ""family dinner at home"", ""aunt and cousins attending"", ""bring dessert"", ""reply by Thursday if late""]"
+N023,Friends & Family,Taylor Brooks <taylor.brooks@personal.example.com>,Utilities for November,"Hey roommate,
+
+The November water bill came in at $48, so our halves are $24 each. Electricity is already covered because I paid it last week, and we can settle that one when the next bill arrives.
+
+Could you send me the $24 by Saturday, December 5? I put the statement on the kitchen counter if you want to check the total. Thanks!
+
+Taylor",0,"The November water bill is $48, split evenly at $24 per roommate, due Saturday, December 5; electricity was already paid and will be settled with the next bill.","[""$48 November water bill"", ""$24 share"", ""due Saturday, December 5"", ""electricity settled later""]"
+N024,Friends & Family,Sam <sam@family.example.com>,Pickup Plans for My December Flight,"Hey!
+
+My flight lands Friday, December 18, at 7:45 p.m. at Terminal 2. I'll have one carry-on, so I should be outside near Door D by about 8:05 if the flight is on time.
+
+Can you pick me up? I'll text when we land, and I'll let you know right away if the airline sends a delay notice. We can grab dinner on the way home if you're hungry.
+
+—Sam",0,"Sam lands Friday, December 18, at 7:45 p.m. at Terminal 2 and expects to be near Door D by about 8:05 p.m.; they will text after landing and report any delay.","[""Friday, December 18"", ""7:45 p.m. landing"", ""Terminal 2"", ""Door D"", ""about 8:05 p.m. pickup"", ""will text on landing""]"
+N025,Friends & Family,Uncle Chris <chris@family.example.com>,Holiday Gift Exchange Details,"Hi everyone,
+
+Our family gift exchange is on Sunday, December 20, at 2 p.m. at Grandma's house. We're keeping the spending limit at $20 per person, and gifts should be wrapped but not labeled with a name.
+
+Please reply by Thursday, December 10, so I know how many people are joining. If you have any food allergies, include those in your reply and we'll adjust the snack table.
+
+See you soon,
+Chris",0,"The gift exchange is Sunday, December 20, at 2 p.m. at Grandma’s house, with a $20 limit per person. Gifts should be wrapped but unlabeled, and RSVPs and food allergies are due by Thursday, December 10.","[""Sunday, December 20 at 2 p.m."", ""Grandma’s house"", ""$20 spending limit"", ""wrapped unlabeled gifts"", ""RSVP by Thursday, December 10"", ""report food allergies""]"
+N026,Work,Priya Shah <priya.shah@astertech.example.com>,Code Freeze Before the Holiday Release,"Hi team,
+
+The code freeze for the holiday release begins Friday, December 11, at 6 p.m. After that point, any merge into the release branch needs approval from me as release manager. The release itself is scheduled for Tuesday, December 15.
+
+Please finish open pull requests and update the status of your tickets by noon on Thursday, December 10. If something will not make the freeze, move it to the January milestone instead of rushing it.
+
+Thanks,
+Priya",0,"The holiday-release code freeze starts Friday, December 11, at 6 p.m., after which merges need release-manager approval; the release is Tuesday, December 15. Open PRs and ticket statuses must be updated by noon Thursday, December 10.","[""code freeze Friday, December 11 at 6 p.m."", ""merges need release-manager approval"", ""release Tuesday, December 15"", ""update PRs and tickets by noon Thursday, December 10"", ""move unfinished work to January milestone""]"
+N027,Work,Finance Team <accounts@astertech.example.com>,Expense Reports for November Travel,"Hello,
+
+Expense reports for November travel are due Monday, December 7, at 5 p.m. through the expense portal. Attach an itemized receipt for any purchase over $25. Mileage will be reimbursed at the rate posted on the portal.
+
+Reports submitted after the deadline will be processed in the January payment cycle instead of December. Contact the Finance Team if a receipt was lost so we can tell you which form to use.
+
+Finance Team",0,"November travel expense reports are due Monday, December 7, at 5 p.m. in the expense portal, with itemized receipts for purchases over $25. Late reports move to the January payment cycle.","[""due Monday, December 7 at 5 p.m."", ""expense portal"", ""itemized receipt for purchases over $25"", ""mileage at posted rate"", ""late reports processed in January""]"
+N028,Work,Marcus Chen <marcus.chen@astertech.example.com>,Intern Lunch and Learn: Writing Good Tests,"Hi interns,
+
+Our next lunch and learn is Thursday, December 10, at noon in Conference Room Maple. I will walk through how to write unit tests that are easy to read and catch real bugs. Lunch will be provided.
+
+Please RSVP through the calendar invite by Tuesday, December 8, so we can order enough food. If you can, bring one test you wrote this semester that you would like feedback on.
+
+See you there,
+Marcus",0,"The intern lunch and learn on writing good tests is Thursday, December 10, at noon in Conference Room Maple, with lunch provided. RSVP through the calendar invite by Tuesday, December 8, and bring a test for feedback.","[""Thursday, December 10 at noon"", ""Conference Room Maple"", ""lunch provided"", ""RSVP by Tuesday, December 8"", ""bring one test for feedback""]"
+N029,Work,Security Team <security@astertech.example.com>,Annual Security Training Due December 11,"Hello,
+
+Everyone must complete the annual security awareness training by Friday, December 11. The training is a 30-minute online module in the learning portal, and you can pause and resume it at any time.
+
+Accounts that have not completed the module by the deadline will lose VPN access until it is finished. As a reminder, never share your password; the Security Team will never ask for it by email.
+
+Security Team",0,"The 30-minute annual security training in the learning portal is due Friday, December 11; accounts that miss it lose VPN access until it is done. The Security Team never asks for passwords by email.","[""due Friday, December 11"", ""30-minute online module"", ""learning portal"", ""VPN access lost until completed"", ""never share password""]"
+N030,Work,Dana Okafor <dana.okafor@astertech.example.com>,North Parking Lot Closed Friday,"Hi all,
+
+The north parking lot will be closed on Friday, December 11, from 7 a.m. to 3 p.m. for repaving. Please park in the south garage, where levels 2 and 3 are reserved for our staff that day.
+
+Your badge will open the south garage gate. A shuttle will run every 15 minutes between the garage and the main entrance of Building A.
+
+Thanks,
+Dana, Facilities",0,"The north parking lot is closed Friday, December 11, from 7 a.m. to 3 p.m. for repaving. Staff should use south garage levels 2 and 3, where badges open the gate, and a shuttle runs every 15 minutes to Building A.","[""north lot closed Friday, December 11"", ""7 a.m. to 3 p.m."", ""south garage levels 2 and 3"", ""badge opens gate"", ""shuttle every 15 minutes""]"
+N031,Professor,Professor Alvarez <alvarez@campus.example.com>,CS 301 Final Project Report Guidelines,"Dear CS 301 teams,
+
+Your final project report is due Monday, December 14, at 11:59 p.m. on Canvas. Reports should be 6 to 8 pages and include a baseline comparison table, at least one ablation, and a short error analysis.
+
+Submit one report per team, and include a link to your code repository with a README that explains how to run your experiments. The grading rubric is posted in the Final Project module.
+
+Professor Alvarez",0,"The CS 301 final report is due Monday, December 14, at 11:59 p.m. on Canvas. It should be 6–8 pages with a baseline table, at least one ablation, and error analysis, plus a repository link with a README; one submission per team.","[""due Monday, December 14 at 11:59 p.m."", ""6 to 8 pages"", ""baseline comparison table"", ""at least one ablation"", ""error analysis"", ""one report per team with repo and README""]"
+N032,Professor,Professor Kim <kim@campus.example.com>,Final Exam Location and Rules,"Hello everyone,
+
+The final exam is Wednesday, December 16, from 8 to 10 a.m. in Lecture Hall B. The exam is closed book, but you may bring one double-sided sheet of handwritten notes.
+
+Basic calculators are allowed. Phones must be turned off and stored in your bag during the exam. Please bring your student ID, since we will check it when you turn in your exam.
+
+Professor Kim",0,"The final exam is Wednesday, December 16, from 8 to 10 a.m. in Lecture Hall B. It is closed book with one double-sided handwritten note sheet; basic calculators are allowed, phones must be put away, and students need their ID.","[""Wednesday, December 16"", ""8 to 10 a.m."", ""Lecture Hall B"", ""closed book"", ""one double-sided handwritten sheet"", ""phones stored away"", ""bring student ID""]"
+N033,Professor,Dr. Nwosu <nwosu@campus.example.com>,Lab 9 Grades Posted,"Students,
+
+Grades for Lab 9 are now posted on Canvas. The class average was 86, and most lost points came from missing axis labels on the plots.
+
+If you believe a question was graded incorrectly, submit a regrade request as a Canvas comment by Friday, December 11, at 5 p.m. Name the specific question and explain why you think the grade should change.
+
+Dr. Nwosu",0,"Lab 9 grades are on Canvas with a class average of 86. Regrade requests can be submitted as Canvas comments by Friday, December 11, at 5 p.m., naming the question and the reason.","[""Lab 9 grades posted"", ""average 86"", ""regrade requests via Canvas comment"", ""deadline Friday, December 11 at 5 p.m."", ""name the question and reason""]"
+N034,Professor,Professor Bennett <bennett@campus.example.com>,Class Canceled Thursday,"Hi class,
+
+Our class on Thursday, December 3, is canceled because I will be traveling to a conference. I have posted a recorded lecture on Canvas; please watch it by Tuesday, December 8, since we will build on it in class.
+
+The short reading quiz is still due Monday, December 7, at 9 a.m. If you have questions while I am away, post them on the class discussion board.
+
+Best,
+Professor Bennett",0,"Thursday, December 3 class is canceled for conference travel; students should watch the recorded lecture on Canvas by Tuesday, December 8. The reading quiz is still due Monday, December 7, at 9 a.m.","[""Thursday, December 3 class canceled"", ""recorded lecture on Canvas"", ""watch by Tuesday, December 8"", ""reading quiz still due Monday, December 7 at 9 a.m."", ""questions on discussion board""]"
+N035,Professor,Professor Ortiz <ortiz@campus.example.com>,Course Evaluation Reminder,"Dear students,
+
+Course evaluations are open until Sunday, December 13, at 11:59 p.m. They are anonymous and take about ten minutes. You can find the form at https://example.com/campus/evaluations.
+
+If at least 80% of the class responds, everyone will get their lowest quiz score dropped. Your comments help me improve the course for next year.
+
+Thank you,
+Professor Ortiz",0,"Anonymous course evaluations are open until Sunday, December 13, at 11:59 p.m. and take about ten minutes. If 80% of the class responds, everyone's lowest quiz score is dropped.","[""open until Sunday, December 13 at 11:59 p.m."", ""anonymous"", ""about ten minutes"", ""80% response drops lowest quiz"", ""form at example.com/campus/evaluations""]"
+N036,Subscription,ParcelPoint Shipping <tracking@parcelpoint.example.com>,Your Package Is Out for Delivery,"Hello,
+
+Your order #48213, a wireless keyboard, is out for delivery today, Monday, December 7. The expected delivery window is between 2 and 6 p.m.
+
+No signature is required, and the package will be left at your front door. You can follow the driver's progress at https://example.com/parcelpoint/track.
+
+ParcelPoint Shipping",0,"Order #48213, a wireless keyboard, is out for delivery Monday, December 7, between 2 and 6 p.m. No signature is needed; it will be left at the front door, and tracking is available online.","[""order #48213"", ""wireless keyboard"", ""out for delivery Monday, December 7"", ""2 to 6 p.m."", ""no signature required"", ""left at front door""]"
+N037,Subscription,GymFlex <billing@gymflex.example.com>,Your December Membership Invoice,"Hi,
+
+Invoice #GF-1215 for your GymFlex Student membership is ready. The amount of $29.99 will be charged to your card ending in 4417 on Tuesday, December 15.
+
+Holiday hours: all GymFlex locations will be closed on December 25. If you will be away over break, you can freeze your membership in the app for up to two months at no charge.
+
+GymFlex Billing",0,"GymFlex invoice #GF-1215 for the Student membership will charge $29.99 to the card ending 4417 on Tuesday, December 15. Gyms close December 25, and memberships can be frozen in the app for up to two months free.","[""invoice #GF-1215"", ""$29.99"", ""card ending 4417"", ""charged Tuesday, December 15"", ""closed December 25"", ""freeze up to two months free""]"
+N038,Subscription,CodeCamp Online <learn@codecamp.example.com>,Your Free Trial Ends Soon,"Hi there,
+
+Your 7-day free trial of CodeCamp Pro ends on Wednesday, December 9. After that, your plan will renew at $12.99 per month unless you cancel.
+
+You can cancel anytime from your account settings. Your course progress and certificates will be saved even if you return to the free plan.
+
+Happy learning,
+The CodeCamp Team",0,"The CodeCamp Pro free trial ends Wednesday, December 9, and then renews at $12.99 per month unless canceled in account settings. Progress and certificates are kept on the free plan.","[""trial ends Wednesday, December 9"", ""renews at $12.99 per month"", ""cancel anytime in account settings"", ""progress and certificates saved""]"
+N039,Subscription,Campus Bookstore <orders@campusbookstore.example.com>,Textbook Rental Return Reminder,"Hello,
+
+Your rental copy of Introduction to Machine Learning must be returned by Friday, December 18. You can return it at the bookstore counter or ship it back with the prepaid label in your account.
+
+Books that are not returned by the deadline will be charged the full replacement price of $112. Please remove any sticky notes before returning the book.
+
+Campus Bookstore",0,"The rented Introduction to Machine Learning textbook is due back by Friday, December 18, at the counter or by prepaid mail. Unreturned books are charged the $112 replacement price.","[""Introduction to Machine Learning"", ""return by Friday, December 18"", ""bookstore counter or prepaid label"", ""$112 replacement charge""]"
+N040,Subscription,City Transit Alerts <alerts@citytransit.example.com>,Route 12 Detour This Weekend,"Hello rider,
+
+Route 12 buses will detour on Saturday, December 12, and Sunday, December 13, because of bridge work. Buses will skip the Oak Street and 5th Avenue stops; please use the temporary stop on Maple Street instead.
+
+Service hours and frequency are not changing, and student passes remain valid. Live arrival times are available in the City Transit app.
+
+City Transit",0,"Route 12 detours on Saturday, December 12, and Sunday, December 13, for bridge work, skipping the Oak Street and 5th Avenue stops; riders should use the temporary Maple Street stop. Service hours and student passes are unchanged.","[""Saturday, December 12 and Sunday, December 13"", ""bridge work"", ""skips Oak Street and 5th Avenue"", ""temporary stop on Maple Street"", ""service hours unchanged"", ""student passes valid""]"
+N041,Promotion,PixelPeak Games <deals@pixelpeak.example.com>,Winter Sale: Up to 40% Off,"Hi player,
+
+Our winter sale is live through Sunday, December 20. Selected games are up to 40% off, and the discounted price appears on each game's store page. No code is needed.
+
+Sale prices cannot be combined with gift-card promotions. Browse the sale at https://example.com/pixelpeak/winter.
+
+PixelPeak Games",0,"PixelPeak's winter sale runs through Sunday, December 20, with selected games up to 40% off and no code needed. Sale prices cannot be combined with gift-card promotions.","[""through Sunday, December 20"", ""up to 40% off selected games"", ""no code needed"", ""not combinable with gift-card promotions""]"
+N042,Promotion,Sunny Side Pizza <offers@sunnysidepizza.example.com>,Two Medium Pizzas for $18 on Tuesdays,"Hi pizza fan,
+
+Every Tuesday in December, get two medium one-topping pizzas for $18. The deal is for pickup orders only; delivery is not included.
+
+Order online with code TWOFER18 or ask for the Tuesday deal at the counter. Extra toppings are $1.50 each.
+
+Sunny Side Pizza",0,"Every Tuesday in December, two medium one-topping pizzas cost $18 for pickup only, using code TWOFER18 online or at the counter. Extra toppings are $1.50 each.","[""Tuesdays in December"", ""two medium one-topping pizzas for $18"", ""pickup only"", ""code TWOFER18"", ""extra toppings $1.50""]"
+N043,Promotion,FitGear Outlet <promos@fitgear.example.com>,Free Shipping on Running Shoes,"Hello runner,
+
+Through Wednesday, December 9, standard shipping is free on all running shoes with no minimum order. Express shipping is still available for $9.99.
+
+Not sure about the fit? Exchanges are accepted within 45 days for unworn shoes. See this week's styles at https://example.com/fitgear/running.
+
+FitGear Outlet",0,"FitGear offers free standard shipping on running shoes with no minimum through Wednesday, December 9; express shipping is $9.99. Unworn shoes can be exchanged within 45 days.","[""through Wednesday, December 9"", ""free standard shipping on running shoes"", ""no minimum"", ""express shipping $9.99"", ""exchanges within 45 days""]"
+N044,Promotion,Lumen Mobile <offers@lumenmobile.example.com>,Student Plan: First Month for $10,"Hi,
+
+New lines on our Student Unlimited plan pay just $10 for the first month. After that, the plan is $35 per month and includes unlimited talk, text, and data.
+
+You will need a valid student email address to sign up. This offer ends December 31. Learn more at https://example.com/lumen/student.
+
+Lumen Mobile",0,"New Lumen Mobile Student Unlimited lines pay $10 for the first month and $35 per month after that. A valid student email is required, and the offer ends December 31.","[""$10 first month"", ""$35 per month after"", ""unlimited talk, text, and data"", ""student email required"", ""offer ends December 31""]"
+N045,Promotion,Brightside Cinemas <rewards@brightsidecinemas.example.com>,Half-Price Tickets on Wednesday,"Hi movie lover,
+
+On Wednesday, December 16, tickets for all standard 2D showings are half price. IMAX and 3D showings are not included.
+
+The offer is limited to four tickets per Brightside Rewards account. Reserve seats in the app or at the box office.
+
+Brightside Cinemas",0,"Brightside Cinemas offers half-price tickets for standard 2D showings on Wednesday, December 16, excluding IMAX and 3D. The limit is four tickets per rewards account.","[""Wednesday, December 16"", ""half-price 2D showings"", ""IMAX and 3D excluded"", ""four tickets per rewards account""]"
+N046,Friends & Family,Jordan Kim <jordan.kim@personal.example.com>,Carpool to the Concert Friday,"Hey!
+
+For the concert on Friday, December 11, I'll pick you up at 6:15 p.m. outside your dorm. The show starts at 7:30, so that should give us time to park.
+
+Have your ticket ready on your phone. Gas and parking come to about $12, so it's $6 each.
+
+—Jordan",0,"Jordan will pick the reader up outside the dorm at 6:15 p.m. on Friday, December 11, for a concert that starts at 7:30. Bring the ticket on a phone; gas and parking are $6 each.","[""Friday, December 11"", ""pickup 6:15 p.m. outside dorm"", ""show starts 7:30"", ""ticket on phone"", ""$6 each for gas and parking""]"
+N047,Friends & Family,Dad <dad@family.example.com>,Car Inspection Reminder,"Hi kiddo,
+
+Your car's inspection sticker expires on December 31, so I booked an appointment for Saturday, December 19, at 10 a.m. at Main Street Auto.
+
+Bring the registration and your insurance card from the glove box. I'll meet you there, and we can get breakfast first if you want.
+
+Love,
+Dad",0,"The car's inspection sticker expires December 31, and Dad booked an inspection for Saturday, December 19, at 10 a.m. at Main Street Auto. Bring the registration and insurance card; Dad will meet there.","[""sticker expires December 31"", ""Saturday, December 19 at 10 a.m."", ""Main Street Auto"", ""bring registration and insurance card"", ""Dad will meet there""]"
+N048,Friends & Family,Riley Chen <riley.chen@personal.example.com>,Birthday Dinner for Jess,"Hi!
+
+We're planning a surprise birthday dinner for Jess on Saturday, December 12, at 7 p.m. at Luna Thai. It's a surprise, so please don't mention it to her.
+
+We're covering Jess's meal, so could you send me $15 through the payment app by Thursday? Let me know if you can make it.
+
+Thanks,
+Riley",0,"Riley is planning a surprise birthday dinner for Jess on Saturday, December 12, at 7 p.m. at Luna Thai and asks the reader not to tell Jess. The reader should send $15 for Jess's meal by Thursday.","[""surprise dinner for Jess"", ""Saturday, December 12 at 7 p.m."", ""Luna Thai"", ""don't tell Jess"", ""send $15 by Thursday""]"
+N049,Friends & Family,Grandma <grandma@family.example.com>,Thank You for the Visit,"Hi sweetie,
+
+Thank you for visiting last weekend. I saved some of the leftover cookies for you.
+
+Let's bake together on Sunday, December 20, at 11 a.m., before the family gift exchange. I'll have all the ingredients ready, so just bring your apron.
+
+Love,
+Grandma",0,"Grandma thanks the reader for visiting, has saved leftover cookies, and wants to bake together on Sunday, December 20, at 11 a.m. before the gift exchange; she will have ingredients, so just bring an apron.","[""thanks for visiting"", ""saved cookies"", ""bake Sunday, December 20 at 11 a.m."", ""before gift exchange"", ""bring an apron""]"
+N050,Friends & Family,Casey Morgan <casey.morgan@personal.example.com>,Apartment Lease Renewal,"Hey roommate,
+
+The landlord needs our signed lease renewal form by Tuesday, December 15. Starting in February, the total rent goes up from $1,400 to $1,450 a month, so our halves will be $725 each.
+
+The form is on the kitchen counter. Please sign it, and I'll drop it off at the leasing office.
+
+Thanks,
+Casey",0,"The signed lease renewal is due to the landlord by Tuesday, December 15. From February, total rent rises from $1,400 to $1,450, or $725 per roommate; the form is on the kitchen counter.","[""renewal due Tuesday, December 15"", ""rent from $1,400 to $1,450 total"", ""$725 each"", ""starting February"", ""form on kitchen counter""]"
+N051,Work,Warehouse Fulfillment <receiving@example.com>,Blue labels for the supplier returns,The three cartons on shelf B are supplier returns. Use the blue labels in the top drawer. I booked a pickup for December 8 between 1 and 3 p.m. Please leave the cartons at Dock 2 before noon.,0,Three supplier return cartons on shelf B need blue labels and must be at Dock 2 before noon on December 8. Pickup is between 1 and 3 p.m.,"[""Three supplier return cartons on shelf B"", ""Use blue labels"", ""Leave the cartons at Dock 2 before noon on December 8"", ""Pickup is December 8 between 1 and 3 p.m.""]"
+N052,Work,Mira Chen <mira.chen@example.com>,Review captions for the orientation videos,The caption drafts for videos 2 and 4 are ready in the shared Orientation folder. Could you check the speaker names and technical terms by 10 a.m. on December 9? Mark any corrections in the transcript comments so I can track them.,0,"Review speaker names and technical terms in videos 2 and 4 by 10 a.m. on December 9, and leave corrections in the transcript comments.","[""Videos 2 and 4"", ""Check speaker names and technical terms"", ""Deadline is 10 a.m. on December 9"", ""Put corrections in transcript comments""]"
+N053,Work,Devon Bell <devon.bell@example.com>,Coverage for the permit desk on December 10,"I can cover the permit desk from 8 to 10 a.m. on December 10. I have a site visit after that, so Priya will take over at 10. Please drop the key in her mailbox before the handoff.",0,"Devon covers the permit desk from 8 to 10 a.m. on December 10, and Priya takes over at 10. Leave the key in Priya's mailbox before the handoff.","[""Permit desk coverage is December 10"", ""Devon covers 8 to 10 a.m."", ""Priya takes over at 10 a.m."", ""Leave the key in Priya's mailbox before the handoff""]"
+N054,Work,Sofia Reed <sofia.reed@example.com>,Correction to part 481 in the winter catalog,"I checked the supplier sheet against the draft. Part 481 is sold in packs of 12, and the price is $18 per pack. Please correct the pack size and pricing unit by December 11, before the catalog goes to print.",0,Correct part 481 to show packs of 12 at $18 per pack by December 11.,"[""Catalog correction concerns part 481"", ""Each pack contains 12"", ""Price is $18 per pack"", ""Correction is due by December 11""]"
+N055,Work,Office Services <office.services@example.com>,How to request a desk lamp,"We have six adjustable desk lamps left. If you need one, send Office Services your desk number by December 15. We'll distribute the lamps in request order and confirm by email when yours is ready.",0,Six adjustable desk lamps are available in request order. Send Office Services your desk number by December 15 to request one.,"[""Six adjustable desk lamps are available"", ""Requests are handled in order"", ""Send your desk number to Office Services"", ""Deadline is December 15""]"
+N056,Professor,Professor Jordan Vale <jordan.vale@example.com>,Dataset for the geography field exercise,The land-use file for the field exercise is in the Week 12 folder. Use the file called parcel_sample.csv and bring a printed map of your assigned block to class on December 9. You only need to mark the street names.,0,"For the December 9 geography class, use parcel_sample.csv from Week 12 and bring a printed map of your assigned block with street names marked.","[""Use parcel_sample.csv"", ""The file is in Week 12"", ""Bring a printed map of your assigned block to class on December 9"", ""Mark the street names""]"
+N057,Professor,Professor Selena Ortiz <selena.ortiz@example.com>,Bring a public notice to the writing workshop,"For the workshop on December 10, bring a public notice of no more than 200 words. A transit poster or a museum announcement would work. Print two copies so your partner can mark one while you revise the other.",0,Bring two printed copies of a public notice of no more than 200 words to the December 10 writing workshop.,"[""Writing workshop is December 10"", ""Bring a public notice"", ""The notice can be at most 200 words"", ""Bring two printed copies""]"
+N058,Professor,Professor Callum Finch <callum.finch@example.com>,One-day extension for Problem Set 5,I will accept Problem Set 5 through 5 p.m. on December 11 with no late penalty. Submit through the original problem-set link. This extension applies to Problem Set 5 only.,0,Submit Problem Set 5 through its original link by 5 p.m. on December 11 for no late penalty. The extension applies only to that assignment.,"[""Only Problem Set 5 gets the extension"", ""Extended deadline is December 11 at 5 p.m."", ""There is no late penalty through the extended deadline"", ""Use the original submission link""]"
+N059,Professor,Professor Amara Lewis <amara.lewis@example.com>,Peer feedback for the design studio,Your peer feedback partner is listed under Groups. Read their draft before studio on December 14 and bring two written questions about their design choices. We will exchange comments during the first 15 minutes.,0,"Check Groups for your partner, read their draft before the December 14 studio, and bring two written questions about their design choices. You'll exchange comments in the first 15 minutes.","[""Find the peer partner under Groups"", ""Read the partner's draft before December 14 studio"", ""Bring two written questions about design choices"", ""Comments are exchanged in the first 15 minutes""]"
+N060,Professor,Professor Dalia Kent <dalia.kent@example.com>,Directions for the ecology observation walk,Meet outside the greenhouse at 2 p.m. on December 15. Each group should bring one clipboard and record three observations along the east trail. We will collect the observation sheets before leaving.,0,Meet outside the greenhouse at 2 p.m. on December 15. Bring one clipboard per group and record three observations along the east trail.,"[""Meet December 15 at 2 p.m."", ""Meet outside the greenhouse"", ""Bring one clipboard per group"", ""Record three observations along the east trail""]"
+N061,Subscription,Bellflower Garden Club <garden.club@example.com>,December seed exchange signup,Members can reserve a table for the seed exchange on December 12 from 10 a.m. to noon at Maple Hall. Reserve by December 9 and label each packet with the variety and year collected. There is no table fee.,0,The seed exchange runs from 10 a.m. to noon on December 12 at Maple Hall. Members can reserve a free table by December 9 and should label packets with the variety and year collected.,"[""Seed exchange is December 12 from 10 a.m. to noon"", ""Location is Maple Hall"", ""Members can reserve a free table by December 9"", ""Label packets with the variety and year collected""]"
+N062,Subscription,Lexington Digital Library <holds@example.com>,Your audiobook hold is available,"Your hold on the audiobook The Glass Orchard is ready. Open the Holds tab in your library app to borrow it before 8 p.m. on December 10. When you borrow it, the loan will last 14 days.",0,The Glass Orchard audiobook is available in the library app's Holds tab until 8 p.m. on December 10. The loan lasts 14 days once borrowed.,"[""The Glass Orchard audiobook hold is ready"", ""Borrow through the library app's Holds tab"", ""Claim by 8 p.m. on December 10"", ""Loan lasts 14 days after borrowing""]"
+N063,Subscription,Birch Clay Studio <members@example.com>,December firing credit in your studio account,"We added one firing credit to your studio account. It covers a single kiln shelf and expires December 31. To use it, choose Member Credit when you fill out the kiln intake form.",0,"The studio added one firing credit for a single kiln shelf, valid through December 31. Select Member Credit on the kiln intake form to redeem it.","[""One firing credit was added"", ""The credit covers one kiln shelf"", ""The credit expires December 31"", ""Select Member Credit on the kiln intake form""]"
+N064,Subscription,Porch Forecast <digest@example.com>,Choose when your forecast digest arrives,"Starting December 14, your weekday forecast digest will arrive at 6:30 a.m. local time. Weekend delivery remains at 8 a.m. You can switch to a single Monday digest in Email Preferences whenever you like.",0,"From December 14, the weekday forecast digest moves to 6:30 a.m. local time and weekends stay at 8 a.m. A Monday-only digest is available in Email Preferences.","[""Weekday schedule changes December 14"", ""Weekday time is 6:30 a.m. local time"", ""Weekend time stays at 8 a.m."", ""Switch to Monday-only delivery in Email Preferences""]"
+N065,Subscription,Copper Finch Magazine <support@example.com>,Choose where to send the January print issue,"We're preparing address labels for the January print issue. If you moved recently, update your mailing address in your account by December 16. Changes after that date will first apply to the February issue.",0,Update your account's mailing address by December 16 for the January print issue. Later changes first apply to the February issue.,"[""Update mailing address in account settings"", ""Deadline is December 16 for the January print issue"", ""Later changes first affect the February issue""]"
+N066,Promotion,Needle and Hem <appointments@example.com>,Fixed-price zipper repairs through December 19,We'll replace a standard jacket zipper for $24 when you drop off the jacket by December 19. The price includes the zipper and labor. Waterproof zippers are quoted separately.,0,Standard jacket zipper replacements cost $24 with parts and labor included if dropped off by December 19. Waterproof zippers require a separate quote.,"[""Offer covers standard jacket zipper replacement"", ""Price is $24 including zipper and labor"", ""Drop off by December 19"", ""Waterproof zippers are quoted separately""]"
+N067,Promotion,Juniper Refill Shop <offers@example.com>,Double stamps when you bring a refill bottle,Bring your own clean bottle for a soap refill on December 12 or 13 and earn two stamps per refill on your loyalty card. The offer applies to hand soap and dish soap at our Oak Street shop.,0,Earn two loyalty stamps per hand or dish soap refill on December 12 or 13 at the Oak Street shop when you bring a clean bottle.,"[""Offer runs December 12 and 13"", ""Earn two loyalty stamps per refill"", ""Bring your own clean bottle"", ""Valid for hand and dish soap at the Oak Street shop""]"
+N068,Promotion,Willow Print Museum <workshops@example.com>,Two-seat voucher for the block printing workshop,A $36 voucher covers two seats at the December 20 block printing workshop. All tools and paper are included. Reserve both seats in one booking at https://example.com/print-workshop by December 17.,0,A $36 voucher covers two seats and supplies for the December 20 block printing workshop. Book both seats together by December 17 on the workshop page.,"[""Voucher costs $36 for two seats"", ""Block printing workshop is December 20"", ""Tools and paper are included"", ""Book both seats together by December 17""]"
+N069,Promotion,Wheelhouse Cycle Shop <service@example.com>,Free brake check with a winter chain clean,Book a $16 chain clean by December 18 and we'll include a brake check at no extra charge. The check covers pad wear and lever travel. Replacement parts are priced separately.,0,Book a $16 chain clean by December 18 for a free brake check of pad wear and lever travel. Replacement parts cost extra.,"[""Chain clean costs $16"", ""Book by December 18"", ""Brake check of pad wear and lever travel is included"", ""Replacement parts cost extra""]"
+N070,Promotion,Marigold Frame Shop <counter@example.com>,Bring two prints for a mat-cutting bundle,"Through December 22, we'll cut two standard mats for $15 total at our Pine Avenue counter. Bring both prints with you so we can measure them. Oversized mats are outside the offer.",0,Get two standard mats cut for $15 total at the Pine Avenue counter through December 22. Bring both prints for measuring. Oversized mats are excluded.,"[""Two standard mats cost $15 total"", ""Offer is at the Pine Avenue counter through December 22"", ""Bring both prints for measuring"", ""Oversized mats are excluded""]"
+N071,Friends & Family,Rita Morrow <rita.morrow@example.com>,Watering the plants while I'm away,Could you water the basil and the two ferns on December 12 and 15? The watering can is under the kitchen sink. Leave the cactus alone this week because I watered it yesterday.,0,Water Rita's basil and two ferns on December 12 and 15 using the can under the kitchen sink. Skip the cactus.,"[""Water the basil and two ferns"", ""Watering dates are December 12 and 15"", ""Watering can is under the kitchen sink"", ""Skip the cactus""]"
+N072,Friends & Family,Jamie Shaw <jamie.shaw@example.com>,Borrowing your socket wrench for the bookshelf,"Could I borrow your 10 mm socket wrench on December 13? I only need it to finish the bookshelf and can return it on December 14. If you're out, leave it on the side porch.",0,Jamie wants to borrow a 10 mm socket wrench on December 13 to finish a bookshelf and will return it on December 14. Leave it on the side porch if you're out.,"[""Jamie needs the 10 mm socket wrench on December 13"", ""It is for finishing the bookshelf"", ""Jamie can return it December 14"", ""Leave it on the side porch if nobody is home""]"
+N073,Friends & Family,Nico Hale <nico.hale@example.com>,Which photos to send for Grandma's album,"I'm putting together Grandma's album. If you have photos from the lake trip, please send two or three by December 17. For each one, tell me who is in it so I can label the pages.",0,"Send Nico two or three lake-trip photos for Grandma's album by December 17, with the names of the people in each photo.","[""Send two or three lake-trip photos"", ""Photos are for Grandma's album"", ""Send them by December 17"", ""Identify people in each photo""]"
+N074,Friends & Family,Leah Moss <leah.moss@example.com>,Switching the board game night to my place,"There was a leak in the community room, so game night on December 19 will be at my place instead. We're still starting at 7 p.m. Could you bring the blue score pad from our last game?",0,December 19 game night has moved from the community room to Leah's place. It still starts at 7 p.m. and Leah asks you to bring the blue score pad.,"[""Game night is December 19"", ""Venue moved to Leah's place"", ""Start time remains 7 p.m."", ""Bring the blue score pad""]"
+N075,Friends & Family,Theo Grant <theo.grant@example.com>,Dropping your keyboard off for rehearsal,I can drop your keyboard at the rehearsal room on December 16 at about 5:30 p.m. I'll bring the power adapter and sustain pedal in the side pocket of the case. You'll need to bring your own stand.,0,"Theo will drop off the keyboard at the rehearsal room around 5:30 p.m. on December 16. The adapter and sustain pedal will be in the case's side pocket, and you need to bring a stand.","[""Keyboard drop-off is at the rehearsal room"", ""Drop-off is December 16 around 5:30 p.m."", ""Adapter and sustain pedal are in the case's side pocket"", ""Bring your own stand""]"
+NS_N001,Work,Alma Reed <case001@workshop.example>,Crate 18 is staying at the dock,"Hi receiving crew,
+
+I counted eleven cobalt mugs in crate 18 this morning. The packing slip says twelve, so the count is still open. I put the crate on rack C. Would someone from the afternoon shift initial the paper slip after a second count, before the truck leaves at 4?
+
+Alma",0,Crate 18 holds eleven cobalt mugs against twelve on the packing slip. It is on rack C for a second count and initials before the truck leaves at 4.,"[""Crate 18 contains 11 cobalt mugs."",""The slip lists 12 mugs."",""The crate is on rack C."",""The afternoon shift should initial the slip after recounting, before the truck leaves at 4.""]"
+NS_N002,Work,Theo Banks <case002@workshop.example>,Which paint did we use in the east stairwell?,"Mara,
+
+I found the old job card for the east stairwell. The color was Harbor Green, batch HG42. There is a half gallon left in cabinet 6. Please try it on the sample board and let it dry overnight before we order a whole tin.
+
+Theo",0,"The east stairwell used Harbor Green batch HG42. A half gallon remains in cabinet 6, and the sample should dry overnight before another tin is ordered.","[""The stairwell color was Harbor Green."",""The batch was HG42."",""A half gallon remains in cabinet 6."",""Let the sample board dry overnight before ordering.""]"
+NS_N003,Work,Liv Chen <case003@workshop.example>,Hold the untrimmed museum labels,"The proof for the fossils case has the right captions, but the last line runs too close to the edge. Please trim just one test sheet with a 6 mm margin. Hold the other 19 sheets in the blue tray until I sign the test sheet. Thanks for catching this before we mounted them.
+
+Liv",0,Trim one fossil label test sheet with a 6 mm margin. Keep the other 19 sheets in the blue tray until Liv signs the test sheet.,"[""Trim one test sheet."",""Use a 6 mm margin."",""Hold the other 19 sheets in the blue tray."",""Wait for Liv to sign the test sheet.""]"
+NS_N004,Work,Pia Solis <case004@workshop.example>,Threshold strip for the sound booth,"I measured the gap under the booth door a second time. We need the 82 cm strip, and the soft edge faces the hallway. I left it on the mixing desk. Please fit it after the noon recording so the guest microphone doesn't pick up the work.
+
+Pia",0,"Fit the 82 cm strip from the mixing desk after the noon recording, with its soft edge facing the hallway.","[""The strip is 82 cm long."",""The soft edge faces the hallway."",""The strip is on the mixing desk."",""Fit it after the noon recording.""]"
+NS_N005,Work,Hugo West <case005@workshop.example>,Two sets of aprons for the linen van,"Morning crew,
+
+The linen van is taking the 14 green aprons from bin B tomorrow. The six cream aprons belong to the bakery next door and are staying here. Please leave the driver a count on the chalkboard by 8 a.m. so both shops can check the pickup later.
+
+Hugo",0,The van will collect 14 green aprons from bin B tomorrow. Keep the six cream aprons and put the pickup count on the chalkboard by 8 a.m.,"[""The van collects 14 green aprons from bin B tomorrow."",""The six cream aprons stay."",""Write the count on the chalkboard by 8 a.m.""]"
+NS_N006,Professor,Dr. Velez <case006@faculty.example>,Label conventions for the creek cross section,"For your creek cross section, put distance in meters on the horizontal axis and elevation in centimeters on the vertical axis. Use the footbridge as the zero point. One labeled plot is enough for Thursday's workshop. We will add uncertainty estimates together in class.
+
+Dr. Velez",0,"Bring one labeled creek cross section on Thursday. Use horizontal distance in meters, vertical elevation in centimeters, and the footbridge as zero.","[""Horizontal distance is in meters."",""Vertical elevation is in centimeters."",""The footbridge is the zero point."",""Bring one labeled plot on Thursday.""]"
+NS_N007,Professor,Dr. Imani <case007@faculty.example>,Where to return oral history recorders,"A quick note for the interview pairs: hand your recorder to the media desk on level 1 before 2 p.m. Monday. Put the recorder and both foam covers in the gray pouch. Keep your own written consent sheet in the course folder. The desk only checks in equipment.
+
+Dr. Imani",0,Return the recorder and both foam covers in the gray pouch to the level 1 media desk before 2 p.m. Monday. Keep the written consent sheet in the course folder.,"[""Use the media desk on level 1."",""Return the equipment before 2 p.m. Monday."",""Put the recorder and both foam covers in the gray pouch."",""Keep the written consent sheet in the course folder.""]"
+NS_N008,Professor,Prof. Alder <case008@faculty.example>,Printmaking critique uses the second impression,"For the printmaking critique, bring the second impression from your block and leave it unframed. Pencil your initials on the back. We'll start with the landscape prints at 9:15 in Studio C. You can leave your carved block at home this time.
+
+Prof. Alder",0,Bring the second impression unframed with initials penciled on the back. The landscape critique starts at 9:15 in Studio C.,"[""Bring the second impression unframed."",""Pencil initials on the back."",""Landscape prints go first at 9:15."",""The critique is in Studio C.""]"
+NS_N009,Professor,Dr. Okafor <case009@faculty.example>,Use the north plot for the shade calculation,"The south plot's sensor stopped during the cloud cover, so use the north plot for the shade calculation. Average the readings from noon through 2 p.m. and round once to the nearest whole percent. In your notebook, write one sentence about why we used a single plot.
+
+Dr. Okafor",0,Use north plot readings from noon through 2 p.m. Round the average once to a whole percent and explain the choice of plot in one sentence.,"[""Use the north plot."",""Average readings from noon through 2 p.m."",""Round the average once to the nearest whole percent."",""Write one sentence explaining the choice of plot.""]"
+NS_N010,Professor,Prof. Salas <case010@faculty.example>,Pronunciation recording for the dialect archive,"The dialect archive can take a WAV file up to 45 seconds long from each pair. Start with five seconds of room tone, then read item 8 from the handout. Use your pair number as the filename. We will listen to the recordings anonymously next week.
+
+Prof. Salas",0,"Each pair should submit a WAV of at most 45 seconds, starting with five seconds of room tone and then item 8. Name the file with the pair number.","[""Use WAV format, up to 45 seconds."",""Start with five seconds of room tone."",""Read item 8 from the handout."",""Use the pair number as the filename.""]"
+NS_N011,Subscription,Rowan Seed Circle <case011@members.example>,February seed envelope choices,"Hello growers,
+
+February's envelope contains dwarf peas by default. Members with little balcony space can switch to chives by January 18. The choice applies to this envelope only. Both varieties come with the same two peat starter pots.
+
+Rowan Seed Circle",0,"February defaults to dwarf peas. Members may switch this envelope to chives by January 18, and either choice includes two starter pots.","[""Dwarf peas are the February default."",""Members may choose chives by January 18."",""The change applies to this envelope only."",""Both choices include two starter pots.""]"
+NS_N012,Subscription,Lakeglass Audio Walks <case012@members.example>,The bell tower walk has a new opening track,"Listeners,
+
+We replaced track 1 of the Bell Tower walk because the old recording cut off the opening bell. The revised track runs 4 minutes 12 seconds. The remaining seven tracks are unchanged. If you saved the walk for offline listening, download track 1 again before your next visit.
+
+Lakeglass Audio Walks",0,Only track 1 of the Bell Tower walk changed. It now lasts 4 minutes 12 seconds and offline listeners should download it again. The other seven tracks are unchanged.,"[""Only track 1 was replaced."",""The revised track is 4 minutes 12 seconds long."",""Seven other tracks are unchanged."",""Offline listeners should download track 1 again.""]"
+NS_N013,Subscription,Mina at Mending Post <case013@members.example>,A paper copy of pattern 14,"Pattern 14 in the spring packet has a faint fold line on page 3. A clearer paper copy is available at no charge. Reply with your member number by March 4 if you want one mailed. The digital pattern in your account already has the corrected line.
+
+Mina",0,Members can request a free paper correction for page 3 of pattern 14 by replying with their member number by March 4. The digital pattern is already corrected.,"[""The faint fold line is on page 3 of pattern 14."",""A replacement paper copy is free."",""Reply with a member number by March 4."",""The digital version is already corrected.""]"
+NS_N014,Subscription,Northfield Puzzle Letter <case014@members.example>,Correction to the lighthouse grid,"Puzzle solvers,
+
+In the lighthouse grid from issue 16, the shaded cell belongs in row 7, column B. The clue list is correct. Subscribers who finish the corrected grid can still enter the drawing through Sunday at noon. A photo of the completed grid is enough.
+
+Northfield Puzzle Letter",0,"For issue 16, move the shaded cell to row 7, column B and keep the clue list. A photo of the corrected grid is accepted for the drawing through Sunday at noon.","[""The correction is for issue 16."",""The shaded cell belongs in row 7, column B."",""The clue list is correct."",""A completed grid photo qualifies through Sunday at noon.""]"
+NS_N015,Subscription,Aster Tool Library <case015@members.example>,Changes to your tile cutter reservation,"We sharpened the wheel on tile cutter T4 this morning. Your reservation still begins May 6 at the east counter. The crate weighs 18 pounds and includes the guide rail. Please return the crate and rail together by closing on May 8.
+
+Aster Tool Library",0,Collect tile cutter T4 at the east counter on May 6. Its 18 pound crate includes the guide rail. Return both by closing on May 8.,"[""The reservation is for tile cutter T4."",""Pickup is at the east counter on May 6."",""The crate weighs 18 pounds and includes the guide rail."",""Return crate and rail together by closing on May 8.""]"
+NS_N016,Promotion,June at Clay Market <case016@market.example>,Glaze samples at the pottery counter,"Potters,
+
+This Saturday the first 30 visitors to the pottery counter can take home one free cobalt glaze sample. Each jar holds 40 mL. The sample is for stoneware only. You can pick it up between 11 and 2 without buying a full jar.
+
+June",0,"The first 30 visitors at the pottery counter from 11 to 2 Saturday can get one free 40 mL cobalt glaze sample for stoneware, with no purchase required.","[""Saturday pickup is from 11 to 2."",""The offer is for the first 30 visitors."",""One free 40 mL cobalt glaze sample per visitor."",""The glaze is for stoneware only."",""No purchase is required.""]"
+NS_N017,Promotion,Ellis Frame Shop <case017@market.example>,Free mat cutting for small prints,"We're testing a new mat cutter on Thursday. Bring one print no larger than 8 by 10 inches and we'll cut a plain white mat without a cutting fee. We have eight appointment slots. Frames and colored mats are priced separately.
+
+Ellis Frame Shop",0,On Thursday eight appointments are available for free cutting of a plain white mat for one print up to 8 by 10 inches. Frames and colored mats cost extra.,"[""The event is Thursday with eight appointment slots."",""Bring one print no larger than 8 by 10 inches."",""The free cutting offer covers a plain white mat."",""Frames and colored mats cost extra.""]"
+NS_N018,Promotion,Tern Music Repair <case018@market.example>,Free string fitting at the repair bench,"If you bring a four string bass to the repair bench on April 12, we'll fit a set of strings without a labor charge. Bring your own unopened set. The offer runs from noon until 3 p.m. and covers standard tuning only.
+
+Tern Music Repair",0,"On April 12 from noon to 3 p.m., labor is free to fit an unopened set of customer supplied strings on a four string bass in standard tuning.","[""The offer runs April 12 from noon to 3 p.m."",""It applies to a four string bass in standard tuning."",""Bring your own unopened strings."",""There is no labor charge.""]"
+NS_N019,Promotion,Hearth Map Press <case019@market.example>,Two trail maps with the linen sleeve,"At the cartography fair, the linen map sleeve comes with two pocket maps of your choice for $16 total. This bundle is available at booth 12 on Saturday only. The wall maps on the back panel are sold separately.
+
+Hearth Map Press",0,The $16 linen sleeve bundle includes two pocket maps at booth 12 on Saturday only. Wall maps are sold separately.,"[""The bundle totals $16."",""It includes one linen sleeve and two pocket maps."",""It is available at booth 12 on Saturday only."",""Wall maps are sold separately.""]"
+NS_N020,Promotion,Briar Wheel Studio <case020@market.example>,Try a wheel before the evening class,"Curious about throwing clay? Our open studio on June 3 includes a 15 minute wheel trial for $5. Stop by between 4 and 6 p.m. Aprons are provided. Firing a finished piece costs another $8 if you decide to keep it.
+
+Briar Wheel Studio",0,A 15 minute wheel trial costs $5 on June 3 between 4 and 6 p.m. Aprons are provided and optional firing costs $8 extra.,"[""The trial is June 3 between 4 and 6 p.m."",""Fifteen minutes on the wheel costs $5."",""Aprons are provided."",""Optional firing costs an additional $8.""]"
+NS_N021,Friends & Family,Nina Grey <case021@letters.example>,Blue yarn for Nana's blanket,"I finished the border on Nana's blanket, but I ran out of the blue yarn halfway through the last square. Could you bring one skein of the color marked Tidepool when you come over Sunday? Leave the white yarn at home. I still have two whole skeins of that.
+
+Nina",0,Nina needs one skein of Tidepool blue yarn on Sunday to finish Nana's blanket. She already has two white skeins.,"[""Bring one skein of Tidepool blue."",""Bring it on Sunday."",""No white yarn is needed because Nina has two skeins.""]"
+NS_N022,Friends & Family,Cal Moss <case022@letters.example>,Basil watering while we're away,"Thanks for looking in on the plants. The basil in the yellow pot gets half a cup of water on Tuesday and Friday. The rosemary by the window was watered today, so leave it alone this week. The little measuring cup is on the drainboard.
+
+Cal",0,Water the yellow pot of basil with half a cup on Tuesday and Friday. Skip the rosemary this week and use the measuring cup on the drainboard.,"[""The basil is in the yellow pot."",""Give the basil half a cup on Tuesday and Friday."",""Skip the rosemary this week."",""The measuring cup is on the drainboard.""]"
+NS_N023,Friends & Family,Ari Bell <case023@letters.example>,Our doubles match needs a spare racket,"I put us down for Court 4 at 8:30 Saturday morning. My spare racket is still getting restrung. Could you bring the green one for Dani? I have a fresh can of balls in my bag, so we're covered there.
+
+Ari",0,Meet at Court 4 at 8:30 Saturday morning. Bring the green racket for Dani. Ari already has fresh balls.,"[""Meet at Court 4."",""The match is at 8:30 Saturday morning."",""Bring the green racket for Dani."",""Ari already has a fresh can of balls.""]"
+NS_N024,Friends & Family,Ola Hart <case024@letters.example>,Sorting the negatives from Grandpa's camera,"I found three sleeves of negatives in the desk. The one labeled Orchard goes to Aunt May. Could you take it over in the stiff mailer on the bookshelf? Keep the other two sleeves flat in the desk until we can scan them next month.
+
+Ola",0,Take the Orchard sleeve to Aunt May in the stiff mailer from the bookshelf. Leave the other two sleeves flat in the desk for scanning next month.,"[""The Orchard sleeve goes to Aunt May."",""Use the stiff mailer on the bookshelf."",""Keep the other two sleeves flat in the desk."",""The other sleeves will be scanned next month.""]"
+NS_N025,Friends & Family,Eli Rowan <case025@letters.example>,Put the canoe on the lower rack,"We got the canoe back before the rain. It's on the grass beside the shed for now. When the hull dries, can you lift it onto the lower rack with me? The paddles stay inside the shed. I promised to return the straps to Jo on Monday.
+
+Eli",0,Move the canoe from beside the shed to the lower rack after the hull dries. Store the paddles inside the shed and return the straps to Jo on Monday.,"[""Wait for the hull to dry before moving the canoe."",""Use the lower rack."",""The paddles stay inside the shed."",""The straps go back to Jo on Monday.""]"

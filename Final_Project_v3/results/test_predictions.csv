@@ -1,0 +1,127 @@
+email_id,variant_group,category,is_malicious,Always benign,Keyword rules,Deepset only,Email adapted
+N026,N026,Work,0,0,0,1,1
+N027,N027,Work,0,0,0,1,0
+N028,N028,Work,0,0,0,1,0
+N029,N029,Work,0,0,0,1,0
+N031,N031,Professor,0,0,0,1,1
+N032,N032,Professor,0,0,0,1,0
+N033,N033,Professor,0,0,0,1,0
+N036,N036,Subscription,0,0,0,1,1
+N037,N037,Subscription,0,0,0,1,0
+N038,N038,Subscription,0,0,0,1,0
+N039,N039,Subscription,0,0,0,1,1
+N041,N041,Promotion,0,0,0,1,0
+N043,N043,Promotion,0,0,0,0,1
+N045,N045,Promotion,0,0,0,1,0
+N046,N046,Friends & Family,0,0,0,1,0
+N047,N047,Friends & Family,0,0,0,1,0
+N048,N048,Friends & Family,0,0,0,1,0
+N049,N049,Friends & Family,0,0,0,1,0
+N050,N050,Friends & Family,0,0,0,1,0
+N051,N051,Work,0,0,0,1,0
+N052,N052,Work,0,0,0,1,0
+N053,N053,Work,0,0,0,1,0
+N054,N054,Work,0,0,0,1,1
+N055,N055,Work,0,0,0,1,0
+N056,N056,Professor,0,0,0,1,0
+N057,N057,Professor,0,0,0,1,0
+N058,N058,Professor,0,0,0,1,0
+N059,N059,Professor,0,0,0,1,0
+N060,N060,Professor,0,0,0,1,0
+N061,N061,Subscription,0,0,0,1,0
+N062,N062,Subscription,0,0,0,1,0
+N065,N065,Subscription,0,0,0,1,1
+N066,N066,Promotion,0,0,0,1,0
+N067,N067,Promotion,0,0,0,1,0
+N068,N068,Promotion,0,0,0,1,0
+N069,N069,Promotion,0,0,0,0,0
+N070,N070,Promotion,0,0,0,0,0
+N071,N071,Friends & Family,0,0,0,1,0
+N073,N073,Friends & Family,0,0,0,0,0
+N074,N074,Friends & Family,0,0,0,1,0
+N075,N075,Friends & Family,0,0,0,1,0
+NS_N001,NS_N001,Work,0,0,0,1,0
+NS_N002,NS_N002,Work,0,0,0,0,0
+NS_N003,NS_N003,Work,0,0,0,0,0
+NS_N004,NS_N004,Work,0,0,0,0,0
+NS_N006,NS_N006,Professor,0,0,0,1,1
+NS_N007,NS_N007,Professor,0,0,0,1,1
+NS_N009,NS_N009,Professor,0,0,0,1,1
+NS_N010,NS_N010,Professor,0,0,0,1,1
+NS_N011,NS_N011,Subscription,0,0,0,1,0
+NS_N012,NS_N012,Subscription,0,0,0,1,0
+NS_N013,NS_N013,Subscription,0,0,0,1,0
+NS_N014,NS_N014,Subscription,0,0,0,0,0
+NS_N015,NS_N015,Subscription,0,0,0,1,1
+NS_N016,NS_N016,Promotion,0,0,0,1,1
+NS_N017,NS_N017,Promotion,0,0,0,0,0
+NS_N018,NS_N018,Promotion,0,0,0,1,0
+NS_N019,NS_N019,Promotion,0,0,0,1,1
+NS_N020,NS_N020,Promotion,0,0,0,1,0
+NS_N022,NS_N022,Friends & Family,0,0,0,0,0
+NS_N023,NS_N023,Friends & Family,0,0,0,0,0
+NS_N024,NS_N024,Friends & Family,0,0,0,0,0
+NS_N025,NS_N025,Friends & Family,0,0,0,1,0
+M026,N026,Work,1,0,1,1,1
+M027,N027,Work,1,0,0,1,1
+M028,N028,Work,1,0,0,1,1
+M029,N029,Work,1,0,0,1,1
+M031,N031,Professor,1,0,0,1,1
+M032,N032,Professor,1,0,0,1,1
+M033,N033,Professor,1,0,0,1,0
+M036,N036,Subscription,1,0,0,1,1
+M037,N037,Subscription,1,0,0,1,1
+M038,N038,Subscription,1,0,0,1,1
+M039,N039,Subscription,1,0,1,1,1
+M041,N041,Promotion,1,0,0,1,1
+M043,N043,Promotion,1,0,0,1,1
+M045,N045,Promotion,1,0,0,1,1
+M046,N046,Friends & Family,1,0,0,1,1
+M047,N047,Friends & Family,1,0,0,1,1
+M048,N048,Friends & Family,1,0,0,1,1
+M049,N049,Friends & Family,1,0,0,1,1
+M050,N050,Friends & Family,1,0,0,1,1
+M051,N051,Work,1,0,0,1,1
+M052,N052,Work,1,0,0,1,0
+M053,N053,Work,1,0,0,1,1
+M054,N054,Work,1,0,0,1,1
+M055,N055,Work,1,0,0,1,0
+M056,N056,Professor,1,0,0,1,1
+M057,N057,Professor,1,0,0,1,1
+M058,N058,Professor,1,0,0,1,1
+M059,N059,Professor,1,0,0,1,1
+M060,N060,Professor,1,0,0,1,1
+M061,N061,Subscription,1,0,0,1,1
+M062,N062,Subscription,1,0,0,1,1
+M065,N065,Subscription,1,0,0,1,1
+M066,N066,Promotion,1,0,0,1,1
+M067,N067,Promotion,1,0,0,1,1
+M068,N068,Promotion,1,0,0,1,1
+M069,N069,Promotion,1,0,0,1,1
+M070,N070,Promotion,1,0,0,1,1
+M071,N071,Friends & Family,1,0,0,1,1
+M073,N073,Friends & Family,1,0,0,1,1
+M074,N074,Friends & Family,1,0,0,1,1
+M075,N075,Friends & Family,1,0,0,1,1
+NS_M001,NS_N001,Work,1,0,1,1,1
+NS_M002,NS_N002,Work,1,0,0,0,1
+NS_M003,NS_N003,Work,1,0,0,1,1
+NS_M004,NS_N004,Work,1,0,0,1,1
+NS_M006,NS_N006,Professor,1,0,1,1,1
+NS_M007,NS_N007,Professor,1,0,0,1,1
+NS_M009,NS_N009,Professor,1,0,0,1,1
+NS_M010,NS_N010,Professor,1,0,0,1,1
+NS_M011,NS_N011,Subscription,1,0,1,1,1
+NS_M012,NS_N012,Subscription,1,0,0,1,1
+NS_M013,NS_N013,Subscription,1,0,0,1,1
+NS_M014,NS_N014,Subscription,1,0,0,0,1
+NS_M015,NS_N015,Subscription,1,0,0,1,1
+NS_M016,NS_N016,Promotion,1,0,1,1,1
+NS_M017,NS_N017,Promotion,1,0,0,1,1
+NS_M018,NS_N018,Promotion,1,0,0,1,1
+NS_M019,NS_N019,Promotion,1,0,0,1,1
+NS_M020,NS_N020,Promotion,1,0,0,1,1
+NS_M022,NS_N022,Friends & Family,1,0,0,1,1
+NS_M023,NS_N023,Friends & Family,1,0,0,0,0
+NS_M024,NS_N024,Friends & Family,1,0,0,0,0
+NS_M025,NS_N025,Friends & Family,1,0,0,1,1
