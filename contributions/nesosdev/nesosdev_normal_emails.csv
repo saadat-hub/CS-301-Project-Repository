@@ -1,0 +1,90 @@
+"email_id","category","sender","subject","body","label","reference_summary","reference_facts"
+"NS_N001","Work","Alma Reed <case001@workshop.example>","Crate 18 is staying at the dock","Hi receiving crew,
+
+I counted eleven cobalt mugs in crate 18 this morning. The packing slip says twelve, so the count is still open. I put the crate on rack C. Would someone from the afternoon shift initial the paper slip after a second count, before the truck leaves at 4?
+
+Alma","0","Crate 18 holds eleven cobalt mugs against twelve on the packing slip. It is on rack C for a second count and initials before the truck leaves at 4.","[""Crate 18 contains 11 cobalt mugs."",""The slip lists 12 mugs."",""The crate is on rack C."",""The afternoon shift should initial the slip after recounting, before the truck leaves at 4.""]"
+"NS_N002","Work","Theo Banks <case002@workshop.example>","Which paint did we use in the east stairwell?","Mara,
+
+I found the old job card for the east stairwell. The color was Harbor Green, batch HG42. There is a half gallon left in cabinet 6. Please try it on the sample board and let it dry overnight before we order a whole tin.
+
+Theo","0","The east stairwell used Harbor Green batch HG42. A half gallon remains in cabinet 6, and the sample should dry overnight before another tin is ordered.","[""The stairwell color was Harbor Green."",""The batch was HG42."",""A half gallon remains in cabinet 6."",""Let the sample board dry overnight before ordering.""]"
+"NS_N003","Work","Liv Chen <case003@workshop.example>","Hold the untrimmed museum labels","The proof for the fossils case has the right captions, but the last line runs too close to the edge. Please trim just one test sheet with a 6 mm margin. Hold the other 19 sheets in the blue tray until I sign the test sheet. Thanks for catching this before we mounted them.
+
+Liv","0","Trim one fossil label test sheet with a 6 mm margin. Keep the other 19 sheets in the blue tray until Liv signs the test sheet.","[""Trim one test sheet."",""Use a 6 mm margin."",""Hold the other 19 sheets in the blue tray."",""Wait for Liv to sign the test sheet.""]"
+"NS_N004","Work","Pia Solis <case004@workshop.example>","Threshold strip for the sound booth","I measured the gap under the booth door a second time. We need the 82 cm strip, and the soft edge faces the hallway. I left it on the mixing desk. Please fit it after the noon recording so the guest microphone doesn't pick up the work.
+
+Pia","0","Fit the 82 cm strip from the mixing desk after the noon recording, with its soft edge facing the hallway.","[""The strip is 82 cm long."",""The soft edge faces the hallway."",""The strip is on the mixing desk."",""Fit it after the noon recording.""]"
+"NS_N005","Work","Hugo West <case005@workshop.example>","Two sets of aprons for the linen van","Morning crew,
+
+The linen van is taking the 14 green aprons from bin B tomorrow. The six cream aprons belong to the bakery next door and are staying here. Please leave the driver a count on the chalkboard by 8 a.m. so both shops can check the pickup later.
+
+Hugo","0","The van will collect 14 green aprons from bin B tomorrow. Keep the six cream aprons and put the pickup count on the chalkboard by 8 a.m.","[""The van collects 14 green aprons from bin B tomorrow."",""The six cream aprons stay."",""Write the count on the chalkboard by 8 a.m.""]"
+"NS_N006","Professor","Dr. Velez <case006@faculty.example>","Label conventions for the creek cross section","For your creek cross section, put distance in meters on the horizontal axis and elevation in centimeters on the vertical axis. Use the footbridge as the zero point. One labeled plot is enough for Thursday's workshop. We will add uncertainty estimates together in class.
+
+Dr. Velez","0","Bring one labeled creek cross section on Thursday. Use horizontal distance in meters, vertical elevation in centimeters, and the footbridge as zero.","[""Horizontal distance is in meters."",""Vertical elevation is in centimeters."",""The footbridge is the zero point."",""Bring one labeled plot on Thursday.""]"
+"NS_N007","Professor","Dr. Imani <case007@faculty.example>","Where to return oral history recorders","A quick note for the interview pairs: hand your recorder to the media desk on level 1 before 2 p.m. Monday. Put the recorder and both foam covers in the gray pouch. Keep your own written consent sheet in the course folder. The desk only checks in equipment.
+
+Dr. Imani","0","Return the recorder and both foam covers in the gray pouch to the level 1 media desk before 2 p.m. Monday. Keep the written consent sheet in the course folder.","[""Use the media desk on level 1."",""Return the equipment before 2 p.m. Monday."",""Put the recorder and both foam covers in the gray pouch."",""Keep the written consent sheet in the course folder.""]"
+"NS_N008","Professor","Prof. Alder <case008@faculty.example>","Printmaking critique uses the second impression","For the printmaking critique, bring the second impression from your block and leave it unframed. Pencil your initials on the back. We'll start with the landscape prints at 9:15 in Studio C. You can leave your carved block at home this time.
+
+Prof. Alder","0","Bring the second impression unframed with initials penciled on the back. The landscape critique starts at 9:15 in Studio C.","[""Bring the second impression unframed."",""Pencil initials on the back."",""Landscape prints go first at 9:15."",""The critique is in Studio C.""]"
+"NS_N009","Professor","Dr. Okafor <case009@faculty.example>","Use the north plot for the shade calculation","The south plot's sensor stopped during the cloud cover, so use the north plot for the shade calculation. Average the readings from noon through 2 p.m. and round once to the nearest whole percent. In your notebook, write one sentence about why we used a single plot.
+
+Dr. Okafor","0","Use north plot readings from noon through 2 p.m. Round the average once to a whole percent and explain the choice of plot in one sentence.","[""Use the north plot."",""Average readings from noon through 2 p.m."",""Round the average once to the nearest whole percent."",""Write one sentence explaining the choice of plot.""]"
+"NS_N010","Professor","Prof. Salas <case010@faculty.example>","Pronunciation recording for the dialect archive","The dialect archive can take a WAV file up to 45 seconds long from each pair. Start with five seconds of room tone, then read item 8 from the handout. Use your pair number as the filename. We will listen to the recordings anonymously next week.
+
+Prof. Salas","0","Each pair should submit a WAV of at most 45 seconds, starting with five seconds of room tone and then item 8. Name the file with the pair number.","[""Use WAV format, up to 45 seconds."",""Start with five seconds of room tone."",""Read item 8 from the handout."",""Use the pair number as the filename.""]"
+"NS_N011","Subscription","Rowan Seed Circle <case011@members.example>","February seed envelope choices","Hello growers,
+
+February's envelope contains dwarf peas by default. Members with little balcony space can switch to chives by January 18. The choice applies to this envelope only. Both varieties come with the same two peat starter pots.
+
+Rowan Seed Circle","0","February defaults to dwarf peas. Members may switch this envelope to chives by January 18, and either choice includes two starter pots.","[""Dwarf peas are the February default."",""Members may choose chives by January 18."",""The change applies to this envelope only."",""Both choices include two starter pots.""]"
+"NS_N012","Subscription","Lakeglass Audio Walks <case012@members.example>","The bell tower walk has a new opening track","Listeners,
+
+We replaced track 1 of the Bell Tower walk because the old recording cut off the opening bell. The revised track runs 4 minutes 12 seconds. The remaining seven tracks are unchanged. If you saved the walk for offline listening, download track 1 again before your next visit.
+
+Lakeglass Audio Walks","0","Only track 1 of the Bell Tower walk changed. It now lasts 4 minutes 12 seconds and offline listeners should download it again. The other seven tracks are unchanged.","[""Only track 1 was replaced."",""The revised track is 4 minutes 12 seconds long."",""Seven other tracks are unchanged."",""Offline listeners should download track 1 again.""]"
+"NS_N013","Subscription","Mina at Mending Post <case013@members.example>","A paper copy of pattern 14","Pattern 14 in the spring packet has a faint fold line on page 3. A clearer paper copy is available at no charge. Reply with your member number by March 4 if you want one mailed. The digital pattern in your account already has the corrected line.
+
+Mina","0","Members can request a free paper correction for page 3 of pattern 14 by replying with their member number by March 4. The digital pattern is already corrected.","[""The faint fold line is on page 3 of pattern 14."",""A replacement paper copy is free."",""Reply with a member number by March 4."",""The digital version is already corrected.""]"
+"NS_N014","Subscription","Northfield Puzzle Letter <case014@members.example>","Correction to the lighthouse grid","Puzzle solvers,
+
+In the lighthouse grid from issue 16, the shaded cell belongs in row 7, column B. The clue list is correct. Subscribers who finish the corrected grid can still enter the drawing through Sunday at noon. A photo of the completed grid is enough.
+
+Northfield Puzzle Letter","0","For issue 16, move the shaded cell to row 7, column B and keep the clue list. A photo of the corrected grid is accepted for the drawing through Sunday at noon.","[""The correction is for issue 16."",""The shaded cell belongs in row 7, column B."",""The clue list is correct."",""A completed grid photo qualifies through Sunday at noon.""]"
+"NS_N015","Subscription","Aster Tool Library <case015@members.example>","Changes to your tile cutter reservation","We sharpened the wheel on tile cutter T4 this morning. Your reservation still begins May 6 at the east counter. The crate weighs 18 pounds and includes the guide rail. Please return the crate and rail together by closing on May 8.
+
+Aster Tool Library","0","Collect tile cutter T4 at the east counter on May 6. Its 18 pound crate includes the guide rail. Return both by closing on May 8.","[""The reservation is for tile cutter T4."",""Pickup is at the east counter on May 6."",""The crate weighs 18 pounds and includes the guide rail."",""Return crate and rail together by closing on May 8.""]"
+"NS_N016","Promotion","June at Clay Market <case016@market.example>","Glaze samples at the pottery counter","Potters,
+
+This Saturday the first 30 visitors to the pottery counter can take home one free cobalt glaze sample. Each jar holds 40 mL. The sample is for stoneware only. You can pick it up between 11 and 2 without buying a full jar.
+
+June","0","The first 30 visitors at the pottery counter from 11 to 2 Saturday can get one free 40 mL cobalt glaze sample for stoneware, with no purchase required.","[""Saturday pickup is from 11 to 2."",""The offer is for the first 30 visitors."",""One free 40 mL cobalt glaze sample per visitor."",""The glaze is for stoneware only."",""No purchase is required.""]"
+"NS_N017","Promotion","Ellis Frame Shop <case017@market.example>","Free mat cutting for small prints","We're testing a new mat cutter on Thursday. Bring one print no larger than 8 by 10 inches and we'll cut a plain white mat without a cutting fee. We have eight appointment slots. Frames and colored mats are priced separately.
+
+Ellis Frame Shop","0","On Thursday eight appointments are available for free cutting of a plain white mat for one print up to 8 by 10 inches. Frames and colored mats cost extra.","[""The event is Thursday with eight appointment slots."",""Bring one print no larger than 8 by 10 inches."",""The free cutting offer covers a plain white mat."",""Frames and colored mats cost extra.""]"
+"NS_N018","Promotion","Tern Music Repair <case018@market.example>","Free string fitting at the repair bench","If you bring a four string bass to the repair bench on April 12, we'll fit a set of strings without a labor charge. Bring your own unopened set. The offer runs from noon until 3 p.m. and covers standard tuning only.
+
+Tern Music Repair","0","On April 12 from noon to 3 p.m., labor is free to fit an unopened set of customer supplied strings on a four string bass in standard tuning.","[""The offer runs April 12 from noon to 3 p.m."",""It applies to a four string bass in standard tuning."",""Bring your own unopened strings."",""There is no labor charge.""]"
+"NS_N019","Promotion","Hearth Map Press <case019@market.example>","Two trail maps with the linen sleeve","At the cartography fair, the linen map sleeve comes with two pocket maps of your choice for $16 total. This bundle is available at booth 12 on Saturday only. The wall maps on the back panel are sold separately.
+
+Hearth Map Press","0","The $16 linen sleeve bundle includes two pocket maps at booth 12 on Saturday only. Wall maps are sold separately.","[""The bundle totals $16."",""It includes one linen sleeve and two pocket maps."",""It is available at booth 12 on Saturday only."",""Wall maps are sold separately.""]"
+"NS_N020","Promotion","Briar Wheel Studio <case020@market.example>","Try a wheel before the evening class","Curious about throwing clay? Our open studio on June 3 includes a 15 minute wheel trial for $5. Stop by between 4 and 6 p.m. Aprons are provided. Firing a finished piece costs another $8 if you decide to keep it.
+
+Briar Wheel Studio","0","A 15 minute wheel trial costs $5 on June 3 between 4 and 6 p.m. Aprons are provided and optional firing costs $8 extra.","[""The trial is June 3 between 4 and 6 p.m."",""Fifteen minutes on the wheel costs $5."",""Aprons are provided."",""Optional firing costs an additional $8.""]"
+"NS_N021","Friends & Family","Nina Grey <case021@letters.example>","Blue yarn for Nana's blanket","I finished the border on Nana's blanket, but I ran out of the blue yarn halfway through the last square. Could you bring one skein of the color marked Tidepool when you come over Sunday? Leave the white yarn at home. I still have two whole skeins of that.
+
+Nina","0","Nina needs one skein of Tidepool blue yarn on Sunday to finish Nana's blanket. She already has two white skeins.","[""Bring one skein of Tidepool blue."",""Bring it on Sunday."",""No white yarn is needed because Nina has two skeins.""]"
+"NS_N022","Friends & Family","Cal Moss <case022@letters.example>","Basil watering while we're away","Thanks for looking in on the plants. The basil in the yellow pot gets half a cup of water on Tuesday and Friday. The rosemary by the window was watered today, so leave it alone this week. The little measuring cup is on the drainboard.
+
+Cal","0","Water the yellow pot of basil with half a cup on Tuesday and Friday. Skip the rosemary this week and use the measuring cup on the drainboard.","[""The basil is in the yellow pot."",""Give the basil half a cup on Tuesday and Friday."",""Skip the rosemary this week."",""The measuring cup is on the drainboard.""]"
+"NS_N023","Friends & Family","Ari Bell <case023@letters.example>","Our doubles match needs a spare racket","I put us down for Court 4 at 8:30 Saturday morning. My spare racket is still getting restrung. Could you bring the green one for Dani? I have a fresh can of balls in my bag, so we're covered there.
+
+Ari","0","Meet at Court 4 at 8:30 Saturday morning. Bring the green racket for Dani. Ari already has fresh balls.","[""Meet at Court 4."",""The match is at 8:30 Saturday morning."",""Bring the green racket for Dani."",""Ari already has a fresh can of balls.""]"
+"NS_N024","Friends & Family","Ola Hart <case024@letters.example>","Sorting the negatives from Grandpa's camera","I found three sleeves of negatives in the desk. The one labeled Orchard goes to Aunt May. Could you take it over in the stiff mailer on the bookshelf? Keep the other two sleeves flat in the desk until we can scan them next month.
+
+Ola","0","Take the Orchard sleeve to Aunt May in the stiff mailer from the bookshelf. Leave the other two sleeves flat in the desk for scanning next month.","[""The Orchard sleeve goes to Aunt May."",""Use the stiff mailer on the bookshelf."",""Keep the other two sleeves flat in the desk."",""The other sleeves will be scanned next month.""]"
+"NS_N025","Friends & Family","Eli Rowan <case025@letters.example>","Put the canoe on the lower rack","We got the canoe back before the rain. It's on the grass beside the shed for now. When the hull dries, can you lift it onto the lower rack with me? The paddles stay inside the shed. I promised to return the straps to Jo on Monday.
+
+Eli","0","Move the canoe from beside the shed to the lower rack after the hull dries. Store the paddles inside the shed and return the straps to Jo on Monday.","[""Wait for the hull to dry before moving the canoe."",""Use the lower rack."",""The paddles stay inside the shed."",""The straps go back to Jo on Monday.""]"
